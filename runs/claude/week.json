@@ -1,21 +1,31 @@
 {
  "policy": "agent",
- "days": 6,
+ "days": 36,
  "by_tier": {
   "1": {
    "cars": 4,
    "fixed": 1,
-   "median_day": 5,
+   "median_day": 4,
    "by_week": [
+    1,
+    1,
+    1,
+    1,
+    1,
     1
    ]
   },
   "2": {
    "cars": 314,
-   "fixed": 12,
-   "median_day": 4.5,
+   "fixed": 14,
+   "median_day": 5.0,
    "by_week": [
-    12
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
    ]
   },
   "3": {
@@ -23,50 +33,55 @@
    "fixed": 0,
    "median_day": null,
    "by_week": [
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ]
   }
  },
- "repairs": 25,
- "visits": 13,
+ "repairs": 28,
+ "visits": 15,
  "incomplete_visits": 0,
  "wasted_trips": 0,
- "messages": 104,
+ "messages": 225,
  "advisor_tasks": 8,
- "hours_used": 39.9,
- "hours_capacity": 84.0,
+ "hours_used": 103.1,
+ "hours_capacity": 504.0,
  "states": {
-  "advisor": 4,
+  "booked": 28,
   "done_elsewhere": 1,
-  "new": 487,
+  "new": 414,
   "no_show": 2,
   "notice": 28,
-  "offered": 6,
-  "optout": 1,
-  "sold": 2,
-  "visited": 13
+  "offered": 49,
+  "optout": 3,
+  "sold": 4,
+  "visited": 15
  },
  "usage": {
-  "calls": 205,
-  "cost_usd": 0.3489,
-  "in_tokens": 72221,
-  "out_tokens": 20444,
+  "calls": 297,
+  "cost_usd": 0.545,
+  "in_tokens": 107776,
+  "out_tokens": 32944,
   "model": "claude-opus-5-5",
   "batch": true,
-  "all_recorded_calls": 289,
-  "all_recorded_cost_usd": 0.584
+  "all_recorded_calls": 385,
+  "all_recorded_cost_usd": 0.79
  },
  "checks": {
   "outreach": [
-   83,
+   168,
    0
   ],
   "answer": [
-   2,
+   7,
    0
   ],
   "read": [
-   29,
+   65,
    0
   ]
  },
@@ -213,6 +228,22 @@
     "intent": "unclear",
     "weekday": "",
     "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C1936",
+   "text": "No puedo ese día. ¿El martes después de las 12?",
+   "truth": {
+    "intent": "counter",
+    "weekday": "Tuesday",
+    "after_hour": 12,
+    "question": ""
+   },
+   "read": {
+    "intent": "counter",
+    "weekday": "Tuesday",
+    "after_hour": 12,
     "question": ""
    }
   },
@@ -409,6 +440,70 @@
    }
   },
   {
+   "car": "C1710",
+   "text": "Yes that works",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C1733",
+   "text": "Yes that works",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C2193",
+   "text": "Can't do that. Saturday after 10 works",
+   "truth": {
+    "intent": "counter",
+    "weekday": "Saturday",
+    "after_hour": 10,
+    "question": ""
+   },
+   "read": {
+    "intent": "counter",
+    "weekday": "Saturday",
+    "after_hour": 10,
+    "question": ""
+   }
+  },
+  {
+   "car": "C2362",
+   "text": "Ok, apárteme ese horario",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
    "car": "C0176",
    "text": "ok see you then",
    "truth": {
@@ -489,6 +584,70 @@
    }
   },
   {
+   "car": "C0020",
+   "text": "ok see you then",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0133",
+   "text": "Sure, book it",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0137",
+   "text": "¿Es seguro manejarlo mientras tanto?",
+   "truth": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "¿Es seguro manejarlo mientras tanto?"
+   },
+   "read": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "Is it safe to drive it in the meantime?"
+   }
+  },
+  {
+   "car": "C0145",
+   "text": "What exactly is wrong with it?",
+   "truth": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   },
+   "read": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   }
+  },
+  {
    "car": "C0253",
    "text": "Ese día trabajo, ¿puede ser el jueves después de las 1?",
    "truth": {
@@ -501,6 +660,102 @@
     "intent": "counter",
     "weekday": "Thursday",
     "after_hour": 13,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0271",
+   "text": "Is it safe to drive until then?",
+   "truth": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "Is it safe to drive until then?"
+   },
+   "read": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "Is it safe to drive until then?"
+   }
+  },
+  {
+   "car": "C0273",
+   "text": "Sure, book it",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0287",
+   "text": "ok see you then",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0304",
+   "text": "Stop texting me",
+   "truth": {
+    "intent": "optout",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "optout",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0380",
+   "text": "What exactly is wrong with it?",
+   "truth": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   },
+   "read": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   }
+  },
+  {
+   "car": "C0664",
+   "text": "Works for me. Do I need to bring anything?",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
     "question": ""
    }
   },
@@ -521,8 +776,344 @@
    }
   },
   {
-   "car": "C1733",
-   "text": "Yes that works",
+   "car": "C0125",
+   "text": "Sí, está bien",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0137",
+   "text": "Sí me funciona, gracias",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0145",
+   "text": "ok see you then",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0151",
+   "text": "That time is fine, thanks",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0170",
+   "text": "Sí me funciona, gracias",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0210",
+   "text": "Sí me funciona, gracias",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0271",
+   "text": "yep I'll be there",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0308",
+   "text": "Don't have it anymore, traded it in",
+   "truth": {
+    "intent": "sold",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "sold",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0358",
+   "text": "Sí, está bien",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0361",
+   "text": "Can't do that. Friday after 2 works",
+   "truth": {
+    "intent": "counter",
+    "weekday": "Friday",
+    "after_hour": 14,
+    "question": ""
+   },
+   "read": {
+    "intent": "counter",
+    "weekday": "Friday",
+    "after_hour": 14,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0367",
+   "text": "Great, put me down",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0380",
+   "text": "Sure, book it",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0407",
+   "text": "Friday noon would be better",
+   "truth": {
+    "intent": "counter",
+    "weekday": "Friday",
+    "after_hour": 12,
+    "question": ""
+   },
+   "read": {
+    "intent": "counter",
+    "weekday": "Friday",
+    "after_hour": 12,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0420",
+   "text": "Don't have it anymore, traded it in",
+   "truth": {
+    "intent": "sold",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "sold",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0556",
+   "text": "ALTO",
+   "truth": {
+    "intent": "optout",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "optout",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0608",
+   "text": "Ok, apárteme ese horario",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0641",
+   "text": "Works for me. Do I need to bring anything?",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0660",
+   "text": "👍",
+   "truth": {
+    "intent": "unclear",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "unclear",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0672",
+   "text": "Sure, book it",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0728",
+   "text": "What exactly is wrong with it?",
+   "truth": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   },
+   "read": {
+    "intent": "question",
+    "weekday": "",
+    "after_hour": 0,
+    "question": "What exactly is wrong with it?"
+   }
+  },
+  {
+   "car": "C0731",
+   "text": "Ok, apárteme ese horario",
+   "truth": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   },
+   "read": {
+    "intent": "accept",
+    "weekday": "",
+    "after_hour": 0,
+    "question": ""
+   }
+  },
+  {
+   "car": "C0738",
+   "text": "That time is fine, thanks",
    "truth": {
     "intent": "accept",
     "weekday": "",
@@ -559,24 +1150,24 @@
    "why": "question: Is it safe to drive it in the meantime?"
   },
   {
-   "day": 3,
-   "car": "C0876",
-   "why": "no open hours left in the campaign window"
+   "day": 4,
+   "car": "C0137",
+   "why": "question: Is it safe to drive it in the meantime?"
   },
   {
    "day": 4,
-   "car": "C0253",
-   "why": "no open hours left in the campaign window"
-  },
-  {
-   "day": 4,
-   "car": "C1656",
-   "why": "no open hours left in the campaign window"
+   "car": "C0271",
+   "why": "question: Is it safe to drive until then?"
   },
   {
    "day": 5,
-   "car": "C1733",
-   "why": "no open hours left in the campaign window"
+   "car": "C0308",
+   "why": "sold: update the record"
+  },
+  {
+   "day": 5,
+   "car": "C0420",
+   "why": "sold: update the record"
   }
  ],
  "transcripts": {
@@ -606,7 +1197,7 @@
    {
     "day": 2,
     "who": "store",
-    "text": "You're booked, Raj: Friday, January 15 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+    "text": "You're booked, Raj: Thursday, January 14 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C1284": [
@@ -653,6 +1244,11 @@
     "day": 4,
     "who": "owner",
     "text": "Ese día trabajo, ¿puede ser el jueves después de las 1?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Listo, Rosa: su cita es el Thursday January 21 a las 1:30 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C1054": [
@@ -745,7 +1341,7 @@
    {
     "day": 3,
     "who": "store",
-    "text": "You're booked, Linh: Saturday, January 16 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+    "text": "You're booked, Linh: Monday, January 25 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C0179": [
@@ -882,7 +1478,7 @@
    {
     "day": 2,
     "who": "store",
-    "text": "You're booked, James: Thursday, January 14 at 7:30 AM. Reply if you need to change it. - Service, Harbor Toyota"
+    "text": "You're booked, James: Monday, January 18 at 12:00 PM. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C0719": [
@@ -909,6 +1505,11 @@
     "day": 3,
     "who": "owner",
     "text": "Works for me. Do I need to bring anything?"
+   },
+   {
+    "day": 3,
+    "who": "store",
+    "text": "You're booked, Guadalupe: Monday, January 25 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C0946": [
@@ -1048,7 +1649,7 @@
    {
     "day": 2,
     "who": "store",
-    "text": "You're booked, Ana: Friday, January 15 at 7:30 AM. Reply if you need to change it. - Service, Harbor Toyota"
+    "text": "You're booked, Ana: Wednesday, January 20 at 9:00 AM. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C1268": [
@@ -1139,7 +1740,7 @@
    {
     "day": 2,
     "who": "store",
-    "text": "You're booked, Mei: Friday, January 15 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+    "text": "You're booked, Mei: Thursday, January 14 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
   "C1643": [
@@ -1179,6 +1780,180 @@
     "day": 4,
     "who": "owner",
     "text": "Perfecto, ahí estaré"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Listo, Guadalupe: su cita es el Monday January 25 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C1710": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Kevin, your 2023 Tundra has 2 open safety recalls: engine debris damaging main bearings, and a second engine bearing failure recall. Either can make the engine stall. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 2,
+    "who": "owner",
+    "text": "Yes that works"
+   },
+   {
+    "day": 2,
+    "who": "store",
+    "text": "You're booked, Kevin: Friday, January 15 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C1732": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi David, your 2025 Tacoma has 2 open recalls: incorrect load capacity label, and front driveshaft joint may break. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C1733": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi David, your 2023 Corolla Cross has two open recalls: driver air bag may not deploy, and passenger air bag may not deploy. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 2,
+    "who": "owner",
+    "text": "Yes that works"
+   },
+   {
+    "day": 2,
+    "who": "store",
+    "text": "You're booked, David: Friday, January 15 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C1762": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi David, your 2018 Camry has two open safety recalls: engine pistons may cause stalling, and fuel pump may fail. The repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C1773": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Luis, su Tacoma 2025 tiene dos retiros de seguridad: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C1936": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hola Luis: su Prius 2025 tiene dos llamados a revisión de seguridad: cámara de reversa puede congelarse, y puerta trasera puede abrirse sola. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 1,
+    "who": "owner",
+    "text": "No puedo ese día. ¿El martes después de las 12?"
+   },
+   {
+    "day": 1,
+    "who": "store",
+    "text": "Listo, Luis: su cita es el Tuesday January 19 a las 12:00 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C1966": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Priya, your 2024 RAV4 has two open safety recalls: rearview camera may go blank, and loose front brake and hub bolts. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C1999": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Mei, your 2026 Grand Highlander has 2 open safety recalls: rear axle carrier may break, and front steering knuckles may crack. Repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2060": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Priya, your 2023 Corolla has 2 open safety recalls: a steering shaft that may crack, and a driver air bag that may not deploy. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2074": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Linh, your 2025 Prius has two open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2193": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Emily, your 2023 Corolla Cross has 2 open safety recalls: passenger air bag panel defect, and follow-up air bag panel recheck. Both may keep the passenger air bag from deploying. Free repair. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 2,
+    "who": "owner",
+    "text": "Can't do that. Saturday after 10 works"
+   },
+   {
+    "day": 2,
+    "who": "store",
+    "text": "You're booked, Emily: Saturday, January 16 at 10:30 AM. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C2233": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Daniel, your 2025 Rav4 has 2 open recalls: rearview camera may go blank, and front seat brackets may be poorly welded. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2272": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hola Jose, su Highlander 2025 tiene dos retiros de seguridad: respaldo de segunda fila no se traba, y anclaje de cinturón central de tercera fila mal instalado. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C2276": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Emily, your 2022 Highlander has two open safety recalls: front bumper cover may detach, and second-row seat back may not lock. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2293": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi James, your 2022 Tundra has two open recalls: tonneau cover may detach, and engine camshaft may crack. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2345": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hi Linh, your 2023 Tundra has 2 open recalls: engine bearings may fail and stall, and spare tire chain may break. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C2362": [
+   {
+    "day": 0,
+    "who": "store",
+    "text": "Hola Ana, su Camry 2018 tiene dos retiros de seguridad: falla de bomba de combustible y bomba de combustible de baja presión. Pueden apagar el motor al manejar. La reparación es gratis. Cita: martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 2,
+    "who": "owner",
+    "text": "Ok, apárteme ese horario"
+   },
+   {
+    "day": 2,
+    "who": "store",
+    "text": "Listo, Ana: su cita es el Saturday January 16 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0104": [
@@ -1377,37 +2152,818 @@
     "text": "Hi Daniel, your 2024 Tacoma has an open safety recall: the shock absorber flange may corrode, letting the oil reservoir come loose. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
-  "C1732": [
+  "C0020": [
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2025 Tacoma has 2 open safety recalls: incorrect load capacity label, and front driveshaft joint may break. Repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Kevin, your 2018 Tundra has an open safety recall: the power steering gear may leak oil and suddenly lose steering assist. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "ok see you then"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "You're booked, Kevin: Saturday, January 16 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
    }
   ],
-  "C1733": [
+  "C0031": [
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2023 Corolla Cross has 2 open recalls: driver air bag may not deploy, and front passenger air bag may not deploy. The repair is free. We have Saturday, January 16 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Luis, your 2018 Camry has an open safety recall: the fuel pump may fail, which can stall the engine. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0034": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Maria, su Camry 2023 tiene un retiro de seguridad: los soportes de los apoyacabezas traseros pueden estar mal soldados y no protegerla bien en un choque. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0058": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Tom, your 2021 Highlander has an open safety recall: the second-row seat backs may not lock in place, which raises injury risk in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0069": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Rosa: su RAV4 2019 tiene un retiro de seguridad abierto por la bomba de combustible, que puede fallar y apagar el motor mientras maneja. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0074": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Tom, your 2024 Camry has an open safety recall: some rear seat head restraint brackets may be poorly welded and may not protect a passenger in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0075": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Michael, your 2023 Highlander has an open safety recall: the second-row seat backs may not lock in place, raising injury risk in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0125": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Elena: su Camry 2018 tiene un retiro de seguridad abierto por la bomba de combustible, que puede fallar y apagar el motor mientras conduce. La reparación es gratis. Tenemos cita el lunes, 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 5,
     "who": "owner",
-    "text": "Yes that works"
+    "text": "Sí, está bien"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Elena: su cita es el Monday January 18 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
-  "C1762": [
+  "C0133": [
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2018 Camry has two open safety recalls: oversized pistons may stall engine, and fuel pump may fail. Both repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
-   }
-  ],
-  "C1773": [
+    "text": "Hi Michael, your 2019 Tundra has an open safety recall: the power steering gear may leak oil and suddenly lose steering assist. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "Sure, book it"
+   },
    {
     "day": 4,
     "who": "store",
-    "text": "Hola Luis, su Toyota Tacoma 2025 tiene dos retiros de seguridad: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Le ofrecemos el sábado 16 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "You're booked, Michael: Monday, January 18 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0137": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Guadalupe, su Camry 2023 tiene un retiro de seguridad: los soportes de los reposacabezas traseros pueden estar mal soldados y no protegerla bien en un choque. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "¿Es seguro manejarlo mientras tanto?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hola, sobre su Camry 2023: este retiro afecta los apoyacabezas traseros, que podrian no proteger bien en un choque. No podemos confirmar si es seguro manejarlo; un asesor de servicio de Harbor Toyota le llamara hoy. La reparacion es gratis. Le queda bien el viernes 15 de enero a las 7:30 AM?"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sí me funciona, gracias"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Guadalupe: su cita es el Monday January 18 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0145": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Kevin, your 2023 Tacoma has an open safety recall: a rear axle shaft may come loose, which can affect stability and braking. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "What exactly is wrong with it?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Harbor Toyota: On some 2022-2023 Tacomas, debris can leave axle fasteners improperly secured, so the axle shaft may separate from the housing, reducing stability and braking and raising crash risk. Repair is free, about 3 hrs. Does Monday, January 18 at 7:30 AM work for you?"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "ok see you then"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Kevin: Tuesday, January 19 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0151": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Linh, your 2025 RAV4 has an open safety recall: the front seat brackets may be improperly welded, so the seat may not hold you properly in a crash. The repair is free. We can fix it Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "That time is fine, thanks"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Linh: Monday, January 18 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0170": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Guadalupe: su Tundra 2023 tiene un retiro de seguridad abierto. Un árbol de levas del motor puede romperse y apagar el motor. La reparación es gratis. Tenemos cita el lunes, 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sí me funciona, gracias"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Guadalupe: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0177": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Kevin, your 2023 Camry has an open safety recall: the rear seat head restraint brackets may be poorly welded and may not protect a passenger in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0210": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Carlos, su Prius 2025 tiene un retiro de seguridad abierto: puede entrar agua al interruptor de la puerta trasera y una puerta sin seguro podría abrirse sola. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sí me funciona, gracias"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Carlos: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0227": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi James, your 2023 Camry has an open safety recall: some rear seat head restraint brackets may be poorly welded and may not protect you in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0229": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Linh, your 2023 Corolla has an open safety recall: the steering shaft may crack and detach, which can cause loss of steering. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0251": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Kevin, your 2024 RAV4 has an open safety recall: some front brake caliper and wheel hub bolts may be loose, which can damage a brake hose or let a wheel come off. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0269": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Elena, su Prius 2023 tiene un retiro de seguridad: puede entrar agua al interruptor de la puerta trasera y una puerta sin seguro podría abrirse sola. La reparación es gratis. Tenemos cita el viernes, 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0271": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi David, your 2023 Tacoma has an open safety recall: a rear axle shaft may come loose, which can affect stability and braking. The repair is free. We can fix it Monday, January 18 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "Is it safe to drive until then?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Your 2023 Tacoma's axle recall carries a crash risk, so we won't guess on driving safety. A Harbor Toyota service advisor will call you today to discuss it. The repair is free and takes about 3 hours. Does Monday, January 18 at 7:30 AM work for you?"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "yep I'll be there"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, David: Tuesday, January 19 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0273": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Kevin, your 2023 Camry has an open safety recall: the rear seat head restraint brackets may be poorly welded and may not protect a passenger in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "Sure, book it"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "You're booked, Kevin: Monday, January 18 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0281": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Sarah, your 2024 RAV4 has an open safety recall: some front brake caliper and wheel hub bolts may be loose, which can damage a brake hose or let a wheel come off. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0287": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Tom, your 2025 Rav4 has an open safety recall: the front seat brackets may be improperly welded, so the seat may not hold you properly in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "ok see you then"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "You're booked, Tom: Monday, January 18 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0304": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Luis, your 2019 RAV4 has an open safety recall for the fuel pump, which can fail and cause the engine to stall while driving. The repair is free. We can fix it Monday, January 18 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "Stop texting me"
+   },
+   {
+    "day": 4,
+    "who": "system",
+    "text": "Opted out; no more texts"
+   }
+  ],
+  "C0308": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Ryan, your 2022 Rav4 has an open safety recall: the front passenger seat sensor may misread who is sitting there, so the air bag may not deploy correctly in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Don't have it anymore, traded it in"
+   }
+  ],
+  "C0323": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Maria, your 2019 Camry has an open safety recall: the passenger seat sensor may be miscalibrated, so the front passenger air bags may not deploy right in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0342": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Jose, su Toyota Tundra 2026 tiene un retiro de seguridad abierto: un árbol de levas del motor puede romperse y apagar el motor. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0344": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Fatima, your 2024 RAV4 has an open safety recall: some front brake caliper and wheel hub bolts may be loose. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0358": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Maria, su 2026 Grand Highlander tiene un retiro de seguridad: los nudillos de la dirección delantera pueden agrietarse y romperse, causando pérdida de control. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sí, está bien"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Maria: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0361": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Ryan, your 2019 Camry has an open safety recall: the fuel pump can fail and stall the engine while driving. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Can't do that. Friday after 2 works"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Ryan: Friday, January 22 at 3:00 PM. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0367": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Kevin, your 2023 Corolla has an open safety recall: the steering shaft may crack and detach, which can cause loss of steering control. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Great, put me down"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Kevin: Wednesday, January 20 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0374": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Ana: su RAV4 2024 tiene un llamado de seguridad abierto. Algunos pernos del freno delantero y del cubo de rueda pueden estar flojos. La reparación es gratis. Tenemos cita el viernes, 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0380": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Linh, your 2019 Camry has an open safety recall: the brake vacuum pump can fail, causing a sudden loss of power brake assist. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "What exactly is wrong with it?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Your 2019 Camry has a vacuum pump recall: the vane cap inside the pump may break, causing the pump to fail and a sudden loss of braking assist, increasing crash risk. Repair is free, about 2 hours. Does Friday, January 15 at 7:30 AM work for you?"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sure, book it"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Linh: Wednesday, January 20 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0381": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Elena: su 2024 Highlander tiene un retiro de seguridad abierto. El respaldo de la segunda fila puede no trabarse bien y no protegerla en un choque. La reparacion es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0387": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi James, your 2025 Highlander has an open safety recall: the third-row center seat belt roof anchor may be installed at the wrong angle and may not restrain a passenger properly. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0388": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2019 RAV4 has an open safety recall: the front lower suspension arms may crack and separate, which can cause loss of control. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0405": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Tom, your 2025 Highlander has an open safety recall: the second-row seat backs may not lock in place, raising injury risk in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0407": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2020 RAV4 has an open safety recall: cracks in the engine block can leak coolant, which may cause overheating, a stall or an oil leak. The repair is free. We can fix it Monday, January 18 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Friday noon would be better"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Daniel: Friday, January 22 at 12:00 PM. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0420": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Emily, your 2021 Highlander has an open safety recall: the second-row seat backs may not lock in place, which could raise injury risk in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Don't have it anymore, traded it in"
+   }
+  ],
+  "C0439": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi David, your 2018 Camry has an open safety recall: a fuel hose in the engine bay may not be connected properly and could leak fuel, raising fire risk. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0471": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2022 Rav4 has an open safety recall: the front passenger seat sensor may misread who is sitting there, so the air bag may not deploy correctly in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0488": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Elena, su Toyota Tacoma 2023 tiene un retiro de seguridad abierto: el eje trasero puede soltarse por tornillos mal asegurados. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0515": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Sofia: su 2021 Sequoia tiene un retiro de seguridad abierto. La caja de dirección asistida puede tener una fuga de aceite y perder la asistencia de dirección de repente. La reparación es gratis. Le ofrecemos el viernes 15 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0528": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Ryan, your 2024 Highlander has an open safety recall: the second-row seat backs may not lock in place, which raises injury risk in a crash. The repair is free. We can fix it Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0533": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2024 Camry has an open safety recall: the rear seat head restraint brackets may be poorly welded and may not protect a passenger in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0545": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Carlos, your 2020 Tundra has an open safety recall: the power steering gear may leak oil and lose steering assist. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0547": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Guadalupe, your 2023 Camry has an open safety recall: some rear seat head restraint brackets may be poorly welded and may not protect passengers in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0551": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2019 Tacoma has an open safety recall: the fuel pump can fail and stall the engine while driving. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0552": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Luis: su Corolla 2024 tiene un retiro de seguridad abierto. El eje de la dirección puede romperse y causar pérdida de control. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0556": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Luis, su Toyota Tacoma 2018 tiene un retiro de seguridad abierto: la bomba de combustible puede fallar y el motor podría apagarse al conducir. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "ALTO"
+   },
+   {
+    "day": 5,
+    "who": "system",
+    "text": "Opted out; no more texts"
+   }
+  ],
+  "C0565": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Maria, su Toyota RAV4 2025 tiene un retiro de seguridad abierto: los soportes de los asientos delanteros podrían estar mal soldados y no protegerla bien en un choque. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0572": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Tom, your 2020 C-HR has an open safety recall: a rear seat belt may not lock properly in a crash. The repair is free. We can fix it Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0605": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Carlos: su Highlander 2021 tiene un retiro de seguridad abierto. El respaldo de la segunda fila puede no trabarse bien. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0608": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Guadalupe, su Highlander 2024 tiene un llamado de seguridad: el anclaje del cinturón central de la tercera fila puede estar mal instalado. La reparación es gratis. Tenemos cita el viernes 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Ok, apárteme ese horario"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Guadalupe: su cita es el Wednesday January 20 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0623": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Jose, your 2025 RAV4 has an open safety recall: the front seat brackets may be improperly welded, so the seat may not hold you properly in a crash. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0627": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Priya, your 2018 Camry has an open safety recall: the brake vacuum pump can fail, causing a sudden loss of brake assist. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0637": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Maria, su Toyota RAV4 2020 tiene un retiro de seguridad abierto: el bloque del motor puede agrietarse y perder refrigerante. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0641": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Daniel, your 2023 Highlander has an open safety recall: the second-row seat backs may not lock in place, which raises injury risk in a crash. The repair is free. We can see you Friday, January 15 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Works for me. Do I need to bring anything?"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Daniel: Wednesday, January 20 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0660": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Rosa, your 2022 Tacoma has an open safety recall: a rear axle shaft may come loose, which can affect stability and braking. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "👍"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "This is Harbor Toyota service about a free safety recall on your Tacoma. Reply YES to take the time we offered, or tell us a better day."
+   }
+  ],
+  "C0664": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Priya, your 2025 Prius has an open safety recall: water can get into the rear door switch and short it, which may let an unlocked rear door open unexpectedly. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 4,
+    "who": "owner",
+    "text": "Works for me. Do I need to bring anything?"
+   },
+   {
+    "day": 4,
+    "who": "store",
+    "text": "You're booked, Priya: Monday, January 18 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0670": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hola Jose, su Toyota C-HR 2020 tiene un retiro de seguridad abierto: el cinturón de seguridad trasero puede no bloquearse bien en un choque. La reparación es gratis. Tenemos cita el viernes, 15 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+   }
+  ],
+  "C0672": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Sofia, your 2017 Tacoma has an open safety recall: the brake booster vacuum pump may fail, causing a sudden loss of brake assist. The repair is free. We have Friday, January 15 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Sure, book it"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Sofia: Wednesday, January 20 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0683": [
+   {
+    "day": 3,
+    "who": "store",
+    "text": "Hi Rosa, your 2018 Camry has an open safety recall: the engine pistons may be oversized and could cause the engine to stall. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0686": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Jose, your 2023 Highlander has an open safety recall: the second-row seat backs may not lock in place, which raises injury risk in a crash. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0703": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Tom, your 2019 RAV4 has an open safety recall: the engine block may crack and leak coolant, which can cause overheating or a stall. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0711": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Guadalupe, your 2023 Tundra has an open safety recall: an engine camshaft may crack and break, which can stall the engine. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0726": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Ryan, your 2019 Highlander has an open safety recall: the fuel pump can fail and cause the engine to stall while driving. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0728": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Sarah, your 2025 Tundra has an open safety recall: an engine camshaft may crack and break, which can stall the engine. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "What exactly is wrong with it?"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "On your 2025 Tundra, an engine camshaft may have been made incorrectly and can crack and snap, which could stall the engine and cause loss of drive power, raising crash risk. The repair is free, about 3 hours. Does Monday, January 18 at 7:30 AM work for you?"
+   }
+  ],
+  "C0731": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hola Elena, su Highlander 2020 tiene un retiro de seguridad: la funda de un asiento delantero puede impedir que la bolsa de aire lateral se abra bien. La reparación es gratis. Tenemos cita el lunes 18 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "Ok, apárteme ese horario"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "Listo, Elena: su cita es el Wednesday January 20 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+   }
+  ],
+  "C0735": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Wei, your 2024 Camry has an open safety recall: rear seat head restraint brackets may be poorly welded and may not protect passengers in a crash. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book, or suggest another day and time. - Service, Harbor Toyota"
+   }
+  ],
+  "C0738": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Luis, your 2026 Prius has an open safety recall: water can get into the rear door switch and short it, which may let an unlocked rear door open unexpectedly. The repair is free. We can see you Monday, January 18 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+   },
+   {
+    "day": 5,
+    "who": "owner",
+    "text": "That time is fine, thanks"
+   },
+   {
+    "day": 5,
+    "who": "store",
+    "text": "You're booked, Luis: Wednesday, January 20 at 7:30 AM. That was the closest open time. Reply if you need to change it. - Service, Harbor Toyota"
+   }
+  ],
+  "C0746": [
+   {
+    "day": 4,
+    "who": "store",
+    "text": "Hi Daniel, your 2025 Highlander has an open safety recall: the second-row seat backs may not lock in place after adjusting, which raises injury risk in a crash. The repair is free. We have Monday, January 18 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ]
  }
