@@ -13,3 +13,4 @@ jobs:
       - run: pytest -q
       - run: python scripts/simulate.py
       - run: git diff --exit-code runs/sim.json
+      - run: python scripts/build_demo.py --check

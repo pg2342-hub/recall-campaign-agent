@@ -105,7 +105,8 @@
 .list{display:grid;gap:6px;align-content:start;max-height:640px;overflow:auto;padding-right:4px}
 .co{all:unset;box-sizing:border-box;display:block;cursor:pointer;border:1px solid var(--rule);border-radius:12px;padding:10px 12px;background:var(--paper);font-size:13px;line-height:1.35}
 .co:hover{border-color:var(--ink-2)}
-.co[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.co[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);background:var(--paper)!important;color:var(--ink)!important}
+.co[aria-pressed=true] .tm{color:var(--ink-2)!important}
 .co .tm{font:400 12px/1 var(--mono);color:var(--ink-2)}
 .co .nm{display:block;font-weight:500;margin:4px 0 2px;color:var(--ink)}
 .st{display:inline-block;font:500 11px/1 var(--mono);padding:4px 7px;border-radius:999px;margin-top:6px;margin-right:4px}
@@ -175,6 +176,7 @@ summary{cursor:pointer;color:var(--ink-2);font-size:14px}
   <h2 id="claude">What Claude does, and what checks it</h2>
   <p class="note">Claude writes each text from the NHTSA record and the slot code picked, reads each reply, and answers questions. It never picks a slot or books anything. Code checks every output before it is used: the owner's name, the exact date and time, the word free, the do-not-drive or park-outside warning exactly when NHTSA gives one, no promise of a loaner, ride or wait time, the right language, and a length that fits two texts. A text that fails is replaced by the store's template.</p>
   <div class="facts" id="facts"></div>
+  <p class="note">On the first recorded run, 5 of 83 texts failed the checks, all Spanish texts naming two or three recalls: they ran past two texts and kept the date in English. The checks swapped in the template. I then gave Claude the date already written in Spanish and a word limit per recall, and reran every outreach text; the counts above are from that second run. Recorded spend across both runs was $<span id="allcost"></span>.</p>
   <h3 style="margin:28px 0 6px;font:300 22px/1.2 var(--serif)" id="reads-h">Reading test</h3>
   <p class="note" id="readnote"></p>
   <div id="readmiss"></div>
@@ -211,7 +213,7 @@ for(const [nm,sub,x] of [["The agent","Ranks by NHTSA risk, offers a time it can
  h+=`<div class="who"><b>${nm}</b><span>${sub}</span></div>`+cols.map(c=>`<div class="num"><b>${c[1](x)}</b><span class="lab">${c[0].toLowerCase()}</span><span>${c[2](x)}</span></div>`).join('');
 }
 $('#cmp').innerHTML=h;
-(function(){const W=900,H=220,L=44,R=16,T=14,B=34,wk=a.by_tier["2"].by_week.length,max=t2(a).cars;
+(function(){const W=900,H=230,L=44,R=40,T=16,B=34,wk=a.by_tier["2"].by_week.length,max=t2(a).cars;
  const X=i=>L+(W-L-R)*(i+1)/wk,Y=v=>T+(H-T-B)*(1-v/max);
  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Crash and fire risk cars fixed by end of each week">`;
  for(const v of [0,100,200,300]) if(v<=max) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule-soft)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
@@ -220,7 +222,7 @@ $('#cmp').innerHTML=h;
  const line=(p,st)=>`<polyline fill="none" ${st} points="${p.map(q=>q.join(',')).join(' ')}"/>`;
  s+=line(pts(b),'stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"');
  s+=line(pts(a),'stroke="var(--green)" stroke-width="3"');
- for(const [x,c,dy] of [[a,"var(--green)",-10],[b,"var(--ink)",18]]) x.by_tier["2"].by_week.forEach((v,i)=>{s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${c}"/><text class="lab" x="${X(i)}" y="${Y(v)+dy}" text-anchor="middle" fill="${c}">${v}</text>`});
+ for(const [x,y,c,up] of [[a,b,"var(--green)",1],[b,a,"var(--ink)",0]]) x.by_tier["2"].by_week.forEach((v,i)=>{const o=y.by_tier["2"].by_week[i];const dy=(v>o||(v==o&&up))?-10:18;s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${c}"/><text class="lab" x="${X(i)}" y="${Y(v)+dy}" text-anchor="middle" fill="${c}">${v}</text>`});
  for(let i=0;i<wk;i++) s+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle">Week ${i+1}</text>`;
  $('#chart').innerHTML=s+'</svg>';})();
 
@@ -242,6 +244,7 @@ draw();
 const C=W.checks,U=W.usage,RT=D.reads,AT=D.answers;
 const rok=RT.filter(r=>r.ok).length, aok=AT.filter(r=>!r.errors.length).length;
 $('#facts').innerHTML=[[C.outreach[0]-C.outreach[1]+" of "+C.outreach[0],"texts Claude wrote passed every check"],[rok+" of "+RT.length,"replies read right in the reading test"],[aok+" of "+AT.length,"answers passed in the answer test"],["$"+U.cost_usd.toFixed(2),`${U.calls} calls, Message Batches API`]].map(([x,y])=>`<div><b>${x}</b><span>${y}</span></div>`).join('');
+$('#allcost').textContent=U.all_recorded_cost_usd.toFixed(2);
 $('#readnote').innerHTML=`Every distinct reply owners send over the six weeks (yes, a different day and time, a question, sold it, fixed elsewhere, stop, or unclear), in English and Spanish, with one in four of the day-and-time variants. A day-and-time reply counts as right only if the day and the earliest hour both match. ${rok} of ${RT.length} were read right.`;
 const miss=RT.filter(r=>!r.ok);
 $('#readmiss').innerHTML=miss.length?`<table class="t"><tr><th>Reply</th><th>Should be</th><th>Claude read</th></tr>${miss.map(r=>`<tr><td>${esc(r.text)}</td><td>${esc(r.truth.intent)} ${esc(r.truth.weekday)} ${r.truth.after_hour||''}</td><td>${esc(r.read.intent)} ${esc(r.read.weekday)} ${r.read.after_hour||''}</td></tr>`).join('')}</table>`:'';

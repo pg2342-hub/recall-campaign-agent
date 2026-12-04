@@ -28,6 +28,13 @@ RECALL_HOURS_PER_DAY = 14.0  # tech hours the shop sets aside for recall work, M
 SLOTS = ["7:30 AM", "9:00 AM", "10:30 AM", "12:00 PM", "1:30 PM", "3:00 PM"]
 
 
+NAMES = {"RAV4": "RAV4", "4RUNNER": "4Runner", "BZ4X": "bZ4X", "C-HR": "C-HR"}
+
+
+def model_name(m: str) -> str:
+    return NAMES.get(m, m.title())
+
+
 @dataclass
 class Car:
     id: str

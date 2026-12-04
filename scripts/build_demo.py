@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from recall import engine as E, llm as L, recalls as R, store as S  # noqa: E402
+from recall.store import model_name as S_model  # noqa: E402
 from record import LIVE_DAYS, _same  # noqa: E402
 
 
@@ -36,7 +37,7 @@ def payload() -> dict:
         stt = r.st[car.id]
         camps = [cs[n] for n in car.open]
         owners.append({
-            "id": car.id, "name": car.owner, "lang": car.lang, "vehicle": f"{car.year} {car.model.title()}",
+            "id": car.id, "name": car.owner, "lang": car.lang, "vehicle": f"{car.year} {S_model(car.model)}",
             "tier": min(c.tier for c in camps),
             "recalls": ", ".join(sorted({c.short for c in camps})),
             "campaigns": [{"number": c.number, "component": c.component.split(":")[0].title() + ": " + c.short,
