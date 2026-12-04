@@ -90,11 +90,12 @@ def _hour(s: str) -> float:
 
 
 class Run:
-    def __init__(self, store: Store, policy: str, model=None, days: int = 36, log_days: int = 0):
+    def __init__(self, store: Store, policy: str, model=None, days: int = 36, log_days: int = 0, stop: int | None = None):
         self.s = store
         self.policy = policy
         self.llm = model or L.Oracle()
         self.days = days
+        self.stop = stop or days  # run only the first `stop` days; the calendar still covers all `days`
         self.cal = Calendar(store, days)
         self.log_days = log_days  # keep full transcripts for cars first contacted before this day
         self.st: dict = {}
@@ -214,7 +215,7 @@ class Run:
             if car.open:
                 self.st[car.id] = {"state": "new", "followed": False, "fixed_day": None, "fixed": []}
         cars = {c.id: c for c in self.s.cars}
-        for d in range(self.days):
+        for d in range(self.stop):
             for cid, reply, rnd in sorted(self.inbox.pop(d, []), key=lambda x: x[0]):
                 (self.on_reply if self.policy == "agent" else self.b_on_reply)(cars[cid], d, reply, rnd)
             (self.agent_day if self.policy == "agent" else self.base_day)(d, cars)
@@ -443,9 +444,9 @@ def _count(it):
     return out
 
 
-def run(store_builder, policy, model=None, days=36, log_days=0):
+def run(store_builder, policy, model=None, days=36, log_days=0, stop=None):
     store = store_builder()
-    r = Run(store, policy, model, days, log_days)
+    r = Run(store, policy, model, days, log_days, stop)
     r.orig_fixable = {c.id: [n for n in c.open if not store.campaigns[n].pending] for c in store.cars if c.open}
     r._tier0 = {c.id: min((store.campaigns[n].tier for n in c.open), default=9) for c in store.cars if c.open}
     return r, r.run()

@@ -24,7 +24,7 @@ def payload() -> dict:
     cs = R.load()
     sim = json.loads((ROOT / "runs/sim.json").read_text())
     week = json.loads((ROOT / "runs/claude/week.json").read_text())
-    r, _ = E.run(lambda: S.build(cs), "agent", model=L.Recorded(), days=LIVE_DAYS, log_days=LIVE_DAYS)
+    r, _ = E.run(lambda: S.build(cs), "agent", model=L.Recorded(), stop=LIVE_DAYS, log_days=LIVE_DAYS)
     adv = {}
     for x in r.advisor:
         adv.setdefault(x["car"], x["why"])

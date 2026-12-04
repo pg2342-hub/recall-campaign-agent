@@ -52,6 +52,6 @@ def test_replay_matches_recording():
     if not week.exists():
         return
     from recall import llm as L
-    r, res = E.run(build, "agent", model=L.Recorded(), days=6, log_days=6)
+    r, res = E.run(build, "agent", model=L.Recorded(), stop=6, log_days=6)
     saved = json.loads(week.read_text())
     assert res["messages"] == saved["messages"] and res["visits"] == saved["visits"]

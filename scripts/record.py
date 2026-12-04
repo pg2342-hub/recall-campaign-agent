@@ -57,7 +57,7 @@ def batch(calls: dict, missing: dict) -> None:
 
 
 def week(model):
-    return E.run(lambda: S.build(R.load()), "agent", model=model, days=LIVE_DAYS, log_days=LIVE_DAYS)
+    return E.run(lambda: S.build(R.load()), "agent", model=model, stop=LIVE_DAYS, log_days=LIVE_DAYS)
 
 
 def read_test(model):
