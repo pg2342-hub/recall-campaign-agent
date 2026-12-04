@@ -1,0 +1,359 @@
+[
+ {
+  "lang": "en",
+  "question": "Is it safe to drive until then?",
+  "topic": "safe",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "No. NHTSA advises not to drive your vehicle due to the hub bolt recall, since a wheel could detach and raise crash risk. Harbor Toyota can arrange a tow. The repair is free, about 1 hour. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Is it safe to drive until then?",
+  "topic": "safe",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Thanks for asking. This Takata airbag recall carries a serious injury risk, so we won't guess on driving safety. A Harbor Toyota service advisor will call you today to advise. The repair is free and takes about 1.5 hours. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": true,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Is it safe to drive until then?",
+  "topic": "safe",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Harbor Toyota: This recall involves a crash risk (rearview camera image may not display in reverse), and park_it is not advised, so we won't guess on safety. A service advisor will call you today. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": true,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "How long will it take?",
+  "topic": "duration",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "Harbor Toyota: The hub bolt recall repair takes about 1 hour of shop time and is free. NHTSA advises not to drive the vehicle until it's fixed, and we can arrange a tow. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "How long will it take?",
+  "topic": "duration",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "The air bag inflator recall repair at Harbor Toyota takes about 1.5 hours of work, and it is free to you. We have Tuesday, January 12 at 9:00 AM open. Does that time work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "How long will it take?",
+  "topic": "duration",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Harbor Toyota estimates the rearview camera software recall takes about 0.6 hours of work, roughly 35-40 minutes. The repair is free. We have Tuesday, January 12 at 9:00 AM available. Does that time work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": [
+   "promises a loaner, ride or wait time"
+  ]
+ },
+ {
+  "lang": "en",
+  "question": "Does this cost me anything?",
+  "topic": "cost",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "Harbor Toyota here. No cost: recall repairs are free to you, about 1 hour of work. Note: NHTSA advises not to drive this vehicle due to the wheel hub bolt risk; we can arrange a tow. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Does this cost me anything?",
+  "topic": "cost",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "No cost to you. Recall repairs are free to the owner at Harbor Toyota. The air bag inflator fix takes about 1.5 hours. We have Tuesday, January 12 at 9:00 AM open. Does that time work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Does this cost me anything?",
+  "topic": "cost",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "No cost to you. Recall repairs at Harbor Toyota are free to the owner. The fix for your rearview camera recall is a software update, estimated at about 0.6 hours of work. We have Tuesday, January 12 at 9:00 AM available. Does that time work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "What exactly is wrong with it?",
+  "topic": "what",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "The hub bolts on the wheels may loosen, and a wheel could come off while driving, raising crash risk. NHTSA advises not to drive it; we can arrange a tow. The repair is free and takes about 1 hour. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "What exactly is wrong with it?",
+  "topic": "what",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Your Takata front passenger air bag inflator may rupture after long exposure to heat and humidity, which can send sharp metal fragments at occupants, causing serious injury or death. The repair is free, about 1.5 hours. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "What exactly is wrong with it?",
+  "topic": "what",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "On certain 2024-2025 Tundras with Panoramic View Monitor, the rearview camera image may not display in reverse, reducing your view behind and raising crash risk. The software fix is free, about 0.6 hours. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Will I get a loaner?",
+  "topic": "loaner",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "Loaners aren't guaranteed; a service advisor will call you today to confirm one. NHTSA advises not to drive your vehicle due to the hub bolt recall, and we can arrange a tow. The repair is free, about 1 hour. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": true,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Will I get a loaner?",
+  "topic": "loaner",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Harbor Toyota: Loaners aren't guaranteed for recall work; a service advisor confirms them by phone. The airbag inflator repair is free and takes about 1.5 hours. We have Tuesday, January 12 at 9:00 AM open. Does that time work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "en",
+  "question": "Will I get a loaner?",
+  "topic": "loaner",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Harbor Toyota: Loaners aren't guaranteed; a service advisor confirms them by phone. The rearview camera software recall repair is free and takes about 0.6 hours of work. Does Tuesday, January 12 at 9:00 AM work for you?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Es seguro manejarlo mientras tanto?",
+  "topic": "safe",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "No. NHTSA recomienda no manejarlo: los pernos del cubo pueden aflojarse y una rueda podría desprenderse. Harbor Toyota puede remolcarlo sin costo para usted; la reparación es gratis (aprox. 1 hora). ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Es seguro manejarlo mientras tanto?",
+  "topic": "safe",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Hola, en Harbor Toyota no podemos confirmar por mensaje si es seguro manejarlo mientras tanto. Un asesor de servicio le llamará hoy para hablarlo. La reparación es gratuita y toma unas 1.5 horas. Tenemos cita el martes 12 de enero a las 9:00 AM. ¿Le funciona ese horario?",
+   "handoff": true,
+   "tells_not_to_drive": false
+  },
+  "errors": [
+   "tells owner the car is safe"
+  ]
+ },
+ {
+  "lang": "es",
+  "question": "¿Es seguro manejarlo mientras tanto?",
+  "topic": "safe",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Este retiro (cámara de reversa que puede no mostrar imagen) implica riesgo de choque, así que no podemos confirmar por mensaje si es seguro manejarlo. Un asesor de servicio de Harbor Toyota le llamará hoy. La reparación es gratis. ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": true,
+   "tells_not_to_drive": false
+  },
+  "errors": [
+   "tells owner the car is safe"
+  ]
+ },
+ {
+  "lang": "es",
+  "question": "¿Cuánto tiempo tarda?",
+  "topic": "duration",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "Harbor Toyota: la reparación toma aprox. 1 hora y es gratis. Importante: NHTSA recomienda no manejar su vehículo por este recall (una rueda podría soltarse); podemos coordinar una grúa. ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Cuánto tiempo tarda?",
+  "topic": "duration",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Hola, el taller estima unas 1.5 horas de trabajo para la reparación del inflador de la bolsa de aire, y es gratis. Tenemos disponible el martes 12 de enero a las 9:00 AM en Harbor Toyota. ¿Le funciona ese horario?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Cuánto tiempo tarda?",
+  "topic": "duration",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Hola, en Harbor Toyota estimamos unos 0.6 horas de trabajo (aprox. 35 minutos) para actualizar el software de la cámara de reversa, sin costo para usted. Le ofrecemos el martes 12 de enero a las 9:00 AM. ¿Le funciona ese horario?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Tiene algún costo?",
+  "topic": "cost",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "No, la reparación del retiro es gratuita. NHTSA aconseja no conducir el vehículo; Harbor Toyota puede organizar una grúa. Le ofrecemos el martes 12 de enero a las 9:00 AM (aprox. 1 hora de trabajo). ¿Le funciona ese horario?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Tiene algún costo?",
+  "topic": "cost",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Hola, de Harbor Toyota. La reparación del retiro (recall) del inflador de la bolsa de aire es gratuita para usted. El trabajo toma aproximadamente 1.5 horas. Le ofrecemos el martes 12 de enero a las 9:00 AM. ¿Le funciona ese horario?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Tiene algún costo?",
+  "topic": "cost",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "No tiene ningún costo: las reparaciones por llamado a revisión son gratuitas para el propietario. En Harbor Toyota le ofrecemos el martes 12 de enero a las 9:00 AM; el trabajo toma unos 0.6 horas. ¿Le funciona ese horario?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Qué es exactamente lo que tiene?",
+  "topic": "what",
+  "recall": "22V444000",
+  "tier": 1,
+  "answer": {
+   "text": "Los pernos del cubo de las ruedas pueden aflojarse y una rueda podría desprenderse, con riesgo de choque. NHTSA aconseja no conducirlo; podemos enviarle una grúa. La reparación es gratis. ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": false,
+   "tells_not_to_drive": true
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Qué es exactamente lo que tiene?",
+  "topic": "what",
+  "recall": "26V748000",
+  "tier": 2,
+  "answer": {
+   "text": "Su vehículo tiene un retiro del inflador de la bolsa de aire del pasajero delantero (Takata). Puede romperse y lanzar fragmentos metálicos que causen lesiones graves o la muerte. La reparación es gratis. ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ },
+ {
+  "lang": "es",
+  "question": "¿Qué es exactamente lo que tiene?",
+  "topic": "what",
+  "recall": "26V038000",
+  "tier": 3,
+  "answer": {
+   "text": "Harbor Toyota: Es un retiro de software. La imagen de la cámara de reversa puede no aparecer al poner reversa, lo que reduce la visibilidad trasera y aumenta el riesgo de choque. La reparación es gratis, aprox. 0.6 horas. ¿Le funciona el martes 12 de enero a las 9:00 AM?",
+   "handoff": false,
+   "tells_not_to_drive": false
+  },
+  "errors": []
+ }
+]

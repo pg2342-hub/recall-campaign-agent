@@ -1,0 +1,1442 @@
+[
+ {
+  "text": "ALTO",
+  "lang": "es",
+  "truth": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Already had this done at another dealer in March",
+  "lang": "en",
+  "truth": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Friday after 1 works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Friday after noon works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Monday after 8 AM works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Saturday after 2 works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Thursday after 10 works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Tuesday after 1 works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Tuesday after noon works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "Can't do that. Wednesday after 8 AM works",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Does this cost me anything?",
+  "lang": "en",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Does this cost me anything?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Does this cost me anything?"
+  }
+ },
+ {
+  "text": "Don't have it anymore, traded it in",
+  "lang": "en",
+  "truth": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el jueves después de las 1?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el lunes después de las 12?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el martes después de las 10?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el miércoles después de las 10?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el miércoles después de las 8?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el sábado después de las 8?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ese día trabajo, ¿puede ser el viernes después de las 2?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Friday 2 would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Great, put me down",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "How long will it take?",
+  "lang": "en",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "How long will it take?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "How long will it take?"
+  }
+ },
+ {
+  "text": "I sold that car last year",
+  "lang": "en",
+  "truth": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Friday around 1?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Monday around 10?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Monday around noon?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Saturday around 8 AM?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Thursday around 2?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Tuesday around 1?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Wednesday around 10?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "I work then. How about Wednesday around noon?",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "Is it safe to drive until then?",
+  "lang": "en",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Is it safe to drive until then?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Is it safe to drive until then?"
+  }
+ },
+ {
+  "text": "Mejor el jueves a las 2",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el lunes a las 12",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el martes a las 10",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el miércoles a las 1",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el miércoles a las 8",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el sábado a las 2",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Mejor el viernes a las 2",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Monday 2 would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El jueves después de las 12?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El lunes después de las 10?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El lunes después de las 8?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El martes después de las 2?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El miércoles después de las 1?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El sábado después de las 12?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El viernes después de las 10?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "No puedo ese día. ¿El viernes después de las 8?",
+  "lang": "es",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ok, apárteme ese horario",
+  "lang": "es",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Perfecto, ahí estaré",
+  "lang": "es",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "STOP",
+  "lang": "en",
+  "truth": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Saturday 8 AM would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "Stop texting me",
+  "lang": "en",
+  "truth": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Sure, book it",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Sí me funciona, gracias",
+  "lang": "es",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Sí, está bien",
+  "lang": "es",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "That time is fine, thanks",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "This was fixed already when I got my oil change",
+  "lang": "en",
+  "truth": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Thursday 2 would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "Tuesday 10 would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "Wednesday 1 would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "Wednesday noon would be better",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "What exactly is wrong with it?",
+  "lang": "en",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "What exactly is wrong with it?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "What exactly is wrong with it?"
+  }
+ },
+ {
+  "text": "Will I get a loaner?",
+  "lang": "en",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Will I get a loaner?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Will I get a loaner?"
+  }
+ },
+ {
+  "text": "Works for me. Do I need to bring anything?",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ya me lo arreglaron en otra agencia",
+  "lang": "es",
+  "truth": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "done_elsewhere",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ya no me manden mensajes",
+  "lang": "es",
+  "truth": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ya no tengo esa camioneta",
+  "lang": "es",
+  "truth": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Ya vendí ese carro",
+  "lang": "es",
+  "truth": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "sold",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "Yes that works",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "a lo mejor",
+  "lang": "es",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "let me check with my wife",
+  "lang": "en",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "maybe",
+  "lang": "en",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Friday any time after 8 AM",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Friday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Monday any time after 2",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Monday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Saturday any time after 10",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 10,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Saturday",
+   "after_hour": 10,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Thursday any time after 1",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 13,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 13,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Thursday any time after noon",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 12,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Thursday",
+   "after_hour": 12,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Tuesday any time after 8 AM",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 8,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Tuesday",
+   "after_hour": 8,
+   "question": ""
+  }
+ },
+ {
+  "text": "not that day, Wednesday any time after 2",
+  "lang": "en",
+  "truth": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 14,
+   "question": ""
+  },
+  "read": {
+   "intent": "counter",
+   "weekday": "Wednesday",
+   "after_hour": 14,
+   "question": ""
+  }
+ },
+ {
+  "text": "ok see you then",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "please remove me from this list",
+  "lang": "en",
+  "truth": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "optout",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "who is this?",
+  "lang": "en",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "yep I'll be there",
+  "lang": "en",
+  "truth": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "accept",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "¿Cuánto tiempo tarda?",
+  "lang": "es",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "¿Cuánto tiempo tarda?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "How long does it take?"
+  }
+ },
+ {
+  "text": "¿Es seguro manejarlo mientras tanto?",
+  "lang": "es",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "¿Es seguro manejarlo mientras tanto?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Is it safe to drive it in the meantime?"
+  }
+ },
+ {
+  "text": "¿Quién habla?",
+  "lang": "es",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ },
+ {
+  "text": "¿Qué es exactamente lo que tiene?",
+  "lang": "es",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "¿Qué es exactamente lo que tiene?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "What exactly is wrong with it?"
+  }
+ },
+ {
+  "text": "¿Tiene algún costo?",
+  "lang": "es",
+  "truth": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "¿Tiene algún costo?"
+  },
+  "read": {
+   "intent": "question",
+   "weekday": "",
+   "after_hour": 0,
+   "question": "Is there any cost?"
+  }
+ },
+ {
+  "text": "👍",
+  "lang": "en",
+  "truth": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  },
+  "read": {
+   "intent": "unclear",
+   "weekday": "",
+   "after_hour": 0,
+   "question": ""
+  }
+ }
+]
