@@ -98,13 +98,13 @@
    "2": {
     "cars": 314,
     "fixed": 147,
-    "median_day": 20,
+    "median_day": 19,
     "by_week": [
      20,
-     44,
-     69,
-     89,
-     121,
+     45,
+     71,
+     99,
+     132,
      147
     ]
    },
@@ -114,29 +114,30 @@
     "median_day": 15.0,
     "by_week": [
      15,
-     34,
-     52,
-     69,
-     83,
+     33,
+     56,
+     68,
+     82,
      90
     ]
    }
   },
   "repairs": 277,
-  "visits": 251,
-  "incomplete_visits": 18,
-  "wasted_trips": 13,
+  "visits": 240,
+  "incomplete_visits": 2,
+  "wasted_trips": 2,
   "messages": 835,
   "advisor_tasks": 0,
-  "hours_used": 435.2,
+  "hours_used": 432.2,
   "hours_capacity": 504.0,
   "states": {
    "done_elsewhere": 17,
    "new": 206,
-   "no_show": 32,
+   "no_show": 30,
+   "notice": 13,
    "optout": 19,
    "sold": 20,
-   "visited": 250
+   "visited": 239
   }
  }
 }

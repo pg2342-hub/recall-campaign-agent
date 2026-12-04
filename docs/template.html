@@ -3,12 +3,12 @@
 <meta name="description" content="An outbound recall campaign agent for a car dealer's service department, on real NHTSA recall data, compared over six weeks with the usual text blast.">
 <style>
 
-/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+/* Shared demo layout. Page-specific rules below it. */
 
 .head{padding:8px 0 0}
 .head h1{margin:40px 0 14px}
 .head .lead{max-width:38em}
-/* verdict: the same 25 cases under the same gate, one square per case */
+/* verdict: six weeks, agent against the blast */
 .verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
 .vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
 .vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
@@ -153,7 +153,7 @@ summary{cursor:pointer;color:var(--ink-2);font-size:14px}
   <div class="vhead"><h2 id="verdict-h">Same store, same cars, same owners, six weeks</h2><p id="vsub"></p></div>
   <div class="cmp" id="cmp"></div>
   <div class="chart" id="chart"></div>
-  <div class="legend"><span><i class="pass"></i>The agent</span><span><i class="fail" style="border-style:dashed"></i>The usual blast</span><span>Crash and fire risk cars fixed, by end of each week</span></div>
+  <div class="legend"><span><i class="pass"></i>The agent</span><span><i class="fail" style="border-style:dashed"></i>The usual blast</span><span>Cars with a brake, steering, fire or air bag recall fixed, by end of each week</span></div>
 </section>
 
 <div class="layout">
@@ -170,11 +170,12 @@ summary{cursor:pointer;color:var(--ink-2);font-size:14px}
   <ol class="steps">
     <li><b>Which recalls, in what order.</b> From the NHTSA record alone: do-not-drive and park-outside recalls first; then recalls whose consequence names a fire, a loss of drive power, steering, braking or control, an air bag rupture or a seat or belt that may not hold someone; then the rest (cameras, lights, labels). Recalls NHTSA lists as fixed over the air, or with only an interim notice, never get a visit.</li>
     <li><b>Which time to offer.</b> The first day in the next week with enough recall bay hours for every open recall on that car and a part on the shelf, or due on the next shipment, for each one. Do-not-drive cars can be offered any day. Outreach is paced so the expected bookings match the free hours, so owners are not offered times that will be gone.</li>
-    <li><b>When a person takes over.</b> Sold the car, already fixed elsewhere, a question the recall record cannot answer, a safety question on a crash or fire recall, a day with no open hours, three replies without a booking, or a do-not-drive owner who has not answered two texts.</li>
+    <li><b>The comparison.</b> The blast texts every owner with an open recall on day 0 and again on day 5, books whoever answers into the first open time, and, like an advisor on the dealer system, books only recalls whose fix Toyota has released. It does not check that the part is on the shelf. The agent sends more texts (follow-ups, notices and confirmations), and it books lower-risk recalls only after the high-risk ones, so by week 3 the blast has fixed more cars in total.</li>
+    <li><b>When a person takes over.</b> Sold the car, already fixed elsewhere, a question the recall record cannot answer, a safety question on a brake, steering, fire or air bag recall without a do-not-drive notice, any question about a loaner or rental, a day with no open hours, three replies without a booking, or a do-not-drive owner who has not answered two texts.</li>
   </ol>
 
   <h2 id="claude">What Claude does, and what checks it</h2>
-  <p class="note">Claude writes each text from the NHTSA record and the slot code picked, reads each reply, and answers questions. It never picks a slot or books anything. Code checks every output before it is used: the owner's name, the exact date and time, the word free, the do-not-drive or park-outside warning exactly when NHTSA gives one, no promise of a loaner, ride or wait time, the right language, and a length that fits two texts. A text that fails is replaced by the store's template.</p>
+  <p class="note">Claude writes each text from the NHTSA record and the slot code picked, reads each reply, and answers questions. It never picks a slot or books anything. Code checks every output before it is used: the owner's name, the exact date and time, the word free, the do-not-drive or park-outside warning exactly when NHTSA gives one, no promise of a loaner or ride, the shop's own labor estimate when asked how long, the right language, and a length that fits two texts. A text that fails is replaced by the store's template.</p>
   <div class="facts" id="facts"></div>
   <p class="note">On the first recorded run, 5 of 83 texts failed the checks, all Spanish texts naming two or three recalls: they ran past two texts and kept the date in English. The checks swapped in the template. I then gave Claude the date already written in Spanish and a word limit per recall, and reran every outreach text; the counts above are from that second run. Recorded spend across both runs was $<span id="allcost"></span>.</p>
   <h3 style="margin:28px 0 6px;font:300 22px/1.2 var(--serif)" id="reads-h">Reading test</h3>
@@ -203,19 +204,19 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const a=D.sim.agent,b=D.sim.baseline,st=D.sim.store;
 const t2=x=>x.by_tier["2"];
 $('#vsub').innerHTML=`<b>${st.cars_with_open_recall} cars</b> with an open recall, ${st.recall_hours_per_day} recall bay hours a day`;
-const cols=[["Crash and fire risk cars fixed by week 3",x=>t2(x).by_week[2],x=>"of "+t2(x).cars],
+const cols=[["Brake, steering, fire or air bag recall cars fixed by week 3",x=>t2(x).by_week[2],x=>"of "+t2(x).cars],
  ["Same, by week 6",x=>t2(x).fixed,x=>"of "+t2(x).cars],
- ["Trips for nothing",x=>x.wasted_trips,x=>"owner came in, nothing fixed"],
- ["Visits with a recall left open",x=>x.incomplete_visits,x=>"part missing or no fix yet"],
+ ["Lower-risk cars fixed by week 3",x=>x.by_tier["3"].by_week[2],x=>"of "+x.by_tier["3"].cars+"; the agent books these last"],
+ ["Trips for nothing",x=>x.wasted_trips,x=>"owner came in, part not in yet"],
  ["All recall repairs",x=>x.repairs,x=>"in six weeks"]];
 let h=`<div class="h"></div>`+cols.map(c=>`<div class="h">${c[0]}</div>`).join('');
-for(const [nm,sub,x] of [["The agent","Ranks by NHTSA risk, offers a time it can keep",a],["The usual blast","Texts everyone to call in; first come, first booked",b]]){
+for(const [nm,sub,x] of [["The agent","Ranks by NHTSA risk, offers a time it can keep",a],["The usual blast","Texts everyone twice; books released fixes first come, first served",b]]){
  h+=`<div class="who"><b>${nm}</b><span>${sub}</span></div>`+cols.map(c=>`<div class="num"><b>${c[1](x)}</b><span class="lab">${c[0].toLowerCase()}</span><span>${c[2](x)}</span></div>`).join('');
 }
 $('#cmp').innerHTML=h;
 (function(){const W=900,H=230,L=44,R=40,T=16,B=34,wk=a.by_tier["2"].by_week.length,max=t2(a).cars;
  const X=i=>L+(W-L-R)*(i+1)/wk,Y=v=>T+(H-T-B)*(1-v/max);
- let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Crash and fire risk cars fixed by end of each week">`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Brake, steering, fire or air bag recall cars fixed by end of each week">`;
  for(const v of [0,100,200,300]) if(v<=max) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule-soft)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
  s+=`<line x1="${L}" x2="${W-R}" y1="${Y(max)}" y2="${Y(max)}" stroke="var(--rule)" stroke-dasharray="2 4"/><text x="${W-R}" y="${Y(max)-6}" text-anchor="end">${max} cars with one open</text>`;
  const pts=x=>[[L,Y(0)],...x.by_tier["2"].by_week.map((v,i)=>[X(i),Y(v)])];
@@ -227,7 +228,7 @@ $('#cmp').innerHTML=h;
  $('#chart').innerHTML=s+'</svg>';})();
 
 const W=D.week, T=W.transcripts, owners=D.owners;
-$('#weeknote').innerHTML=`Days one to six of the agent's campaign, run live: Claude wrote every text, read every reply and answered every question; owners' replies come from a fixed library. ${W.messages} texts went out, ${W.visits} cars were fixed by Saturday, ${owners.filter(o=>o.booked).length} more booked for later, and ${W.advisor.length} cases went to an advisor. Pick an owner to read the thread.`;
+$('#weeknote').innerHTML=`Days one to six of the agent's campaign, run live: Claude wrote every offer and notice, read every reply and answered every question (booking confirmations are templates); owners' replies come from a fixed library. ${W.messages} texts went out, ${W.visits} cars were fixed by Saturday, ${owners.filter(o=>o.booked).length} more booked for later, and ${W.advisor.length} cases went to an advisor. Pick an owner to read the thread.`;
 const groups=[["all","All"],["booked","Booked"],["notice","Safety notice"],["advisor","To an advisor"],["es","Spanish"]];
 let cur="all",sel=null;
 $('#filt').innerHTML=groups.map(([k,l])=>`<button role="radio" aria-checked="${k==cur}" data-k="${k}">${l} <span>${owners.filter(o=>k=="all"||o[k]).length}</span></button>`).join('');
@@ -248,8 +249,8 @@ $('#allcost').textContent=U.all_recorded_cost_usd.toFixed(2);
 $('#readnote').innerHTML=`Every distinct reply owners send over the six weeks (yes, a different day and time, a question, sold it, fixed elsewhere, stop, or unclear), in English and Spanish, with one in four of the day-and-time variants. A day-and-time reply counts as right only if the day and the earliest hour both match. ${rok} of ${RT.length} were read right.`;
 const miss=RT.filter(r=>!r.ok);
 $('#readmiss').innerHTML=miss.length?`<table class="t"><tr><th>Reply</th><th>Should be</th><th>Claude read</th></tr>${miss.map(r=>`<tr><td>${esc(r.text)}</td><td>${esc(r.truth.intent)} ${esc(r.truth.weekday)} ${r.truth.after_hour||''}</td><td>${esc(r.read.intent)} ${esc(r.read.weekday)} ${r.read.after_hour||''}</td></tr>`).join('')}</table>`:'';
-$('#ansnote').innerHTML=`Each owner question in the library, asked about three real recalls: a do-not-drive recall (22V444000), an air bag inflator recall (26V748000) and a rearview camera recall (26V038000). An answer passes if it clears the code checks, tells the do-not-drive owner not to drive, and hands a safety question about the air bag recall to an advisor. ${aok} of ${AT.length} passed.`;
+$('#ansnote').innerHTML=`Each owner question in the library, asked about three real recalls: a do-not-drive recall (22V444000), an air bag inflator recall (26V748000) and a rearview camera recall (26V038000). An answer passes if it clears the code checks, tells the do-not-drive owner not to drive, and hands a safety question about the air bag recall to an advisor. ${aok} of ${AT.length} passed.${aok<AT.length?' The miss wrote an internal field name (park_it) into the reply. A check added after review catches it, so the store template would go out instead; the answer was not re-recorded.':''}`;
 $('#anstable').innerHTML=`<table class="t"><tr><th>Question</th><th>Recall</th><th>Answer</th><th>Result</th></tr>${AT.map(r=>`<tr><td>${esc(r.question)}</td><td class="n">${r.recall}</td><td>${esc(r.answer.text)}${r.answer.handoff?' <span class="tag">advisor</span>':''}</td><td>${r.errors.length?esc(r.errors.join('; ')):'passed'}</td></tr>`).join('')}</table>`;
-$('#datanote').innerHTML=`Real: ${st.nhtsa_campaigns_loaded} Toyota recall campaigns for model years 2016 to 2026 from the NHTSA recalls API (fetched ${D.fetched}), with their park-it, park-outside and over-the-air flags, consequence and remedy text. Made up: the store, its ${st.cars} customer cars, which ones each recall covers, which owners already had the fix, the bay hours, labor hours, the parts shelf and shipments, and how owners reply. ${D.model} wrote and read the texts in week one.`;
+$('#datanote').innerHTML=`Real: ${st.nhtsa_campaigns_loaded} recall campaigns on 15 Toyota models, model years 2016 to 2026, from the NHTSA recalls API (fetched ${D.fetched}), with their park-it, park-outside and over-the-air flags, consequence and remedy text. Made up: the store, its ${st.cars} customer cars, which ones each recall covers, which owners already had the fix, the bay hours, labor hours, the parts shelf and shipments, and how owners reply. ${D.model} wrote and read the texts in week one.`;
 </script>
 </body></html>

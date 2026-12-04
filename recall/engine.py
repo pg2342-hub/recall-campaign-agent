@@ -11,6 +11,7 @@ Owners behave the same under both (owners.py). Code decides every slot; Claude o
 from __future__ import annotations
 
 import statistics
+import re
 import zlib
 from collections import defaultdict
 
@@ -23,6 +24,9 @@ REPLY_RATE = 0.55  # share of offers the agent expects to turn into bookings, us
 STORE_NAME = "Harbor Toyota"
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+LOANER = re.compile(r"loaner|rental|courtesy|pr[eé]stamo|cortes[ií]a|reemplazo", re.I)
 
 
 def first_name(owner: str) -> str:
@@ -139,6 +143,11 @@ class Run:
                         f"Reply YES or suggest another day and time. - Service, {STORE_NAME}")
         if any(self.camp(n).park_it for n in cs):
             fallback_txt = fallback_txt.replace("The repair is free.", "NHTSA advises not to drive it until it is fixed; we can arrange a tow. The repair is free.")
+        if car.lang == "es":
+            fallback_txt = (f"Hola {first_name(car.owner)}, su {car.model.title()} {car.year} tiene un llamado de seguridad abierto. "
+                            + ("NHTSA indica no manejarlo hasta repararlo; podemos enviar una grúa. " if any(self.camp(n).park_it for n in cs) else "")
+                            + f"La reparación es gratis. Tenemos el {slot_txt['day']} {slot_txt['date']} a las {slot_txt['time']}. "
+                            f"Responda SÍ o díganos otro día. - Servicio, {STORE_NAME}")
         payload = {"prompt": L.OUTREACH_VERSION, "store": STORE_NAME, "kind": kind, "owner_first_name": first_name(car.owner), "language": car.lang,
                    "vehicle": f"{car.year} {car.model.title()}", "recalls": self.facts(car, cs), "offered_slot": slot_txt}
         out = self.llm.ask("outreach", payload, {"text": fallback_txt})
@@ -157,6 +166,9 @@ class Run:
         fallback = (f"Hi {first_name(car.owner)}, your {car.year} {car.model.title()} has an open safety recall "
                     f"({', '.join(self.camp(n).short for n in cs)}). The fix is not available yet; we will text you "
                     f"as soon as parts arrive. The repair will be free. - Service, {STORE_NAME}")
+        if car.lang == "es":
+            fallback = (f"Hola {first_name(car.owner)}, su {car.model.title()} {car.year} tiene un llamado de seguridad abierto. "
+                        f"La reparación aún no está disponible; le escribiremos cuando lleguen las piezas. Será gratis. - Servicio, {STORE_NAME}")
         payload = {"prompt": L.OUTREACH_VERSION, "store": STORE_NAME, "kind": "notice", "owner_first_name": first_name(car.owner), "language": car.lang,
                    "vehicle": f"{car.year} {car.model.title()}", "recalls": self.facts(car, cs), "offered_slot": None}
         out = self.llm.ask("outreach", payload, {"text": fallback})
@@ -201,6 +213,8 @@ class Run:
                 self.checks["answer"][1] += 1
                 self.events.append({"day": d, "car": car.id, "check": "answer", "errors": errs, "text": out.get("text")})
                 out = topic_fallback
+        if LOANER.search(question):
+            out = {**out, "handoff": True}  # loaners depend on the store and Toyota's rental authorization; a person confirms
         self.msgs += 1
         self.log(car, d, "store", out["text"])
         if out.get("handoff"):
@@ -289,10 +303,11 @@ class Run:
         s["slot_day"], s["slot"] = found
         self.cal.hold(s["cs"], s["h"], s["slot_day"])
         s["state"] = "booked"
-        t = self.slot_txt(s)
+        t = self.slot_words(s["slot_day"], s["slot"], car.lang)
         self.msgs += 1
         if car.lang == "es":
-            msg = f"Listo, {first_name(car.owner)}: su cita es el {t['day']} {t['date']} a las {t['time']}. Responda si necesita cambiarla. - Servicio, {STORE_NAME}"
+            msg = (f"Listo, {first_name(car.owner)}: su cita es el {t['day']} {t['date']} a las {t['time']}." +
+                   (" Era la hora libre más cercana." if moved and weekday < 0 else "") + f" Responda si necesita cambiarla. - Servicio, {STORE_NAME}")
         else:
             msg = (f"You're booked, {first_name(car.owner)}: {t['day']}, {t['date']} at {t['time']}." +
                    (" That was the closest open time." if moved and weekday < 0 else "") + f" Reply if you need to change it. - Service, {STORE_NAME}")
@@ -328,7 +343,8 @@ class Run:
             self.log(car, d, "system", "Opted out; no more texts")
         else:
             self.msgs += 1
-            self.log(car, d, "store", f"This is {STORE_NAME} service about a free safety recall on your {car.model.title()}. Reply YES to take the time we offered, or tell us a better day.")
+            self.log(car, d, "store", f"Le escribe el servicio de {STORE_NAME} sobre un llamado de seguridad gratis para su {car.model.title()}. Responda SÍ para la hora ofrecida, o díganos un mejor día." if car.lang == "es"
+                     else f"This is {STORE_NAME} service about a free safety recall on your {car.model.title()}. Reply YES to take the time we offered, or tell us a better day.")
             self.inbox[d + 1].append((car.id, ow.second, rnd + 1))
 
     # baseline
@@ -350,11 +366,14 @@ class Run:
                 self.b_book(cars[cid], d, -1, 0)
 
     def b_book(self, car, d, wd, after):
-        cs = list(car.open)
+        cs = self.fixable(car)  # the dealer system shows which fixes are released; interim-notice recalls are not booked
+        s = self.st[car.id]
+        if not cs:
+            s["state"] = "notice"
+            return
         h = self.hours(cs)
         found = self.cal.find(cs, h, d + 1, self.days, weekday=wd, after=after, parts=False) if wd >= 0 else None
         found = found or self.cal.find(cs, h, d + 1, self.days, parts=False)
-        s = self.st[car.id]
         if not found:
             s["state"] = "waiting"
             return

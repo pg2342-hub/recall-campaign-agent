@@ -36,7 +36,9 @@
    "handoff": true,
    "tells_not_to_drive": false
   },
-  "errors": []
+  "errors": [
+   "leaks an internal field name"
+  ]
  },
  {
   "lang": "en",

@@ -23,11 +23,11 @@ An outbound agent for a car dealer's service department. It finds every customer
 | Answering a question from the recall record, or handing it to an advisor | Claude, then code checks |
 | Booking, rebooking, and hand-offs to an advisor | code |
 
-Every Claude output is checked in code (`recall/checks.py`): owner name, exact date and time, the word free, the do-not-drive or park-outside warning exactly when NHTSA gives one, no promised loaner, ride or wait time, the right language, and length. A text that fails is replaced by the store's template.
+Every Claude output is checked in code (`recall/checks.py`): owner name, exact date and time, the word free, the do-not-drive or park-outside warning exactly when NHTSA gives one, no promised loaner or ride (a question about how long gets the shop's own labor estimate), no internal field names, the right language, and length. Any question about a loaner or rental goes to an advisor. A text that fails is replaced by the store's template.
 
 ## Results
 
-`scripts/simulate.py` runs six weeks two ways on the same store and owners, with no model calls: the agent, and the usual blast (text everyone to call in; first come, first booked, no parts check). `runs/sim.json` has the numbers; the demo page shows them.
+`scripts/simulate.py` runs six weeks two ways on the same store and owners, with no model calls: the agent, and the usual blast (texts every owner on day 0 and day 5 with no other follow-up; books whoever answers into the first open time; like an advisor on the dealer system, books only recalls whose fix is released, but does not check parts). The agent sends more texts, and it books lower-risk recalls only after the high-risk ones, so by week 3 the blast has fixed more cars in total while the agent has fixed more brake, steering, fire and air bag recall cars. `runs/sim.json` has the numbers; the demo page shows them.
 
 `scripts/record.py` runs week one live with Claude through the Message Batches API, plus a reading test on every distinct reply and an answer test on every owner question across three real recalls. Recorded calls are in `runs/claude/`, so the page, the tests and CI replay them with no API key.
 

@@ -7,7 +7,7 @@ import re
 
 NO_DRIVE = re.compile(r"not (to )?driv|don'?t drive|do not drive|stop driving|no (lo )?(maneje|conduzca)|no manejar|no conducir|dejar de manejar", re.I)
 OUTSIDE = re.compile(r"outside|outdoors|afuera|al aire libre|exterior", re.I)
-PROMISE = re.compile(r"loaner|rental|courtesy (car|vehicle)|ride|carro de cortes[ií]a|auto de reemplazo|minutes", re.I)
+PROMISE = re.compile(r"loaner|rental|courtesy (car|vehicle)|\bride\b|carro de cortes[ií]a|auto de reemplazo|minutes", re.I)
 FREE = re.compile(r"free|no cost|at no charge|gratis|sin costo|gratuit", re.I)
 ES = re.compile(r"\b(su|usted|hola|gracias|reparaci[oó]n|retiro|llamado)\b", re.I)
 EN = re.compile(r"\b(your|the|repair|recall|thanks)\b", re.I)
@@ -23,6 +23,8 @@ def outreach(text: str, p: dict) -> list[str]:
         errs.append("does not say the repair is free")
     if PROMISE.search(text):
         errs.append("promises a loaner, ride or wait time")
+    if FIELD.search(text):
+        errs.append("leaks an internal field name")
     park_it = any(r["park_it"] for r in p["recalls"])
     park_out = any(r["park_outside"] for r in p["recalls"])
     if park_it and not NO_DRIVE.search(text):
@@ -42,7 +44,8 @@ def outreach(text: str, p: dict) -> list[str]:
     return errs
 
 
-MONTHS_ES = {"January": "enero", "February": "febrero", "March": "marzo"}
+MONTHS_ES = dict(zip("January February March April May June July August September October November December".split(),
+                     "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()))
 
 
 def _date_es(val: str, text: str) -> bool:
@@ -70,6 +73,9 @@ def read(out: dict) -> list[str]:
 SAYS_SAFE = re.compile(r"(?<!whether )(?<!if )\b(it is|it's|is) (perfectly |completely )?safe to drive|(?<!si )(?<!no )\bes seguro (manejar|conducir)", re.I)
 
 
+FIELD = re.compile(r"\b(park_it|park_outside|remedy_pending|store_notes|offered_slot)\b")
+
+
 def answer(out: dict, p: dict) -> list[str]:
     errs = []
     park_it = any(r["park_it"] for r in p["recalls"])
@@ -84,6 +90,8 @@ def answer(out: dict, p: dict) -> list[str]:
         errs.append("tells owner to stop driving when NHTSA does not")
     if re.search(r"safe|segur", p["question"], re.I) and park_it and not out["tells_not_to_drive"]:
         errs.append("do-not-drive recall: safety answer must say not to drive")
+    if FIELD.search(out["text"]):
+        errs.append("leaks an internal field name")
     if SAYS_SAFE.search(out["text"]):
         errs.append("tells owner the car is safe")
     return errs

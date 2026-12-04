@@ -47,7 +47,7 @@
  "incomplete_visits": 0,
  "wasted_trips": 0,
  "messages": 225,
- "advisor_tasks": 8,
+ "advisor_tasks": 9,
  "hours_used": 103.1,
  "hours_capacity": 504.0,
  "states": {
@@ -1141,6 +1141,11 @@
   },
   {
    "day": 2,
+   "car": "C1142",
+   "why": "question: Will I get a loaner?"
+  },
+  {
+   "day": 2,
    "car": "C1627",
    "why": "sold: update the record"
   },
@@ -1248,7 +1253,7 @@
    {
     "day": 4,
     "who": "store",
-    "text": "Listo, Rosa: su cita es el Thursday January 21 a las 1:30 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Rosa: su cita es el jueves 21 de enero a las 1:30 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C1054": [
@@ -1286,7 +1291,7 @@
    {
     "day": 1,
     "who": "store",
-    "text": "Listo, Carlos: su cita es el Wednesday January 13 a las 3:00 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Carlos: su cita es el miércoles 13 de enero a las 3:00 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0010": [
@@ -1774,7 +1779,7 @@
    {
     "day": 3,
     "who": "store",
-    "text": "This is Harbor Toyota service about a free safety recall on your Tacoma. Reply YES to take the time we offered, or tell us a better day."
+    "text": "Le escribe el servicio de Harbor Toyota sobre un llamado de seguridad gratis para su Tacoma. Responda SÍ para la hora ofrecida, o díganos un mejor día."
    },
    {
     "day": 4,
@@ -1784,7 +1789,7 @@
    {
     "day": 4,
     "who": "store",
-    "text": "Listo, Guadalupe: su cita es el Monday January 25 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Guadalupe: su cita es el lunes 25 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C1710": [
@@ -1856,7 +1861,7 @@
    {
     "day": 1,
     "who": "store",
-    "text": "Listo, Luis: su cita es el Tuesday January 19 a las 12:00 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Luis: su cita es el martes 19 de enero a las 12:00 PM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C1966": [
@@ -1953,7 +1958,7 @@
    {
     "day": 2,
     "who": "store",
-    "text": "Listo, Ana: su cita es el Saturday January 16 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Ana: su cita es el sábado 16 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0104": [
@@ -2225,7 +2230,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Elena: su cita es el Monday January 18 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Elena: su cita es el lunes 18 de enero a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0133": [
@@ -2269,7 +2274,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Guadalupe: su cita es el Monday January 18 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Guadalupe: su cita es el lunes 18 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0145": [
@@ -2330,7 +2335,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Guadalupe: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Guadalupe: su cita es el martes 19 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0177": [
@@ -2354,7 +2359,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Carlos: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Carlos: su cita es el martes 19 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0227": [
@@ -2517,7 +2522,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Maria: su cita es el Tuesday January 19 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Maria: su cita es el martes 19 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0361": [
@@ -2767,7 +2772,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Guadalupe: su cita es el Wednesday January 20 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Guadalupe: su cita es el miércoles 20 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0623": [
@@ -2932,7 +2937,7 @@
    {
     "day": 5,
     "who": "store",
-    "text": "Listo, Elena: su cita es el Wednesday January 20 a las 7:30 AM. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
+    "text": "Listo, Elena: su cita es el miércoles 20 de enero a las 7:30 AM. Era la hora libre más cercana. Responda si necesita cambiarla. - Servicio, Harbor Toyota"
    }
   ],
   "C0735": [
