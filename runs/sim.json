@@ -1,0 +1,142 @@
+{
+ "store": {
+  "cars": 2400,
+  "cars_with_open_recall": 544,
+  "open_recalls": 638,
+  "campaigns": 74,
+  "nhtsa_campaigns_loaded": 107,
+  "recall_hours_per_day": 14.0,
+  "days": 36,
+  "start": "2027-01-11",
+  "short_parts": 15,
+  "pending_remedy": [
+   "23V865000",
+   "26V514000"
+  ]
+ },
+ "agent": {
+  "policy": "agent",
+  "days": 36,
+  "by_tier": {
+   "1": {
+    "cars": 4,
+    "fixed": 1,
+    "median_day": 4,
+    "by_week": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2": {
+    "cars": 314,
+    "fixed": 148,
+    "median_day": 15.0,
+    "by_week": [
+     14,
+     54,
+     94,
+     126,
+     145,
+     148
+    ]
+   },
+   "3": {
+    "cars": 198,
+    "fixed": 87,
+    "median_day": 32,
+    "by_week": [
+     0,
+     0,
+     0,
+     0,
+     22,
+     87
+    ]
+   }
+  },
+  "repairs": 275,
+  "visits": 236,
+  "incomplete_visits": 0,
+  "wasted_trips": 0,
+  "messages": 1160,
+  "advisor_tasks": 82,
+  "hours_used": 430.6,
+  "hours_capacity": 504.0,
+  "states": {
+   "advisor": 2,
+   "done_elsewhere": 16,
+   "no_answer": 174,
+   "no_show": 30,
+   "notice": 28,
+   "offered": 21,
+   "optout": 18,
+   "sold": 19,
+   "visited": 236
+  }
+ },
+ "baseline": {
+  "policy": "baseline",
+  "days": 36,
+  "by_tier": {
+   "1": {
+    "cars": 4,
+    "fixed": 1,
+    "median_day": 15,
+    "by_week": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2": {
+    "cars": 314,
+    "fixed": 147,
+    "median_day": 20,
+    "by_week": [
+     20,
+     44,
+     69,
+     89,
+     121,
+     147
+    ]
+   },
+   "3": {
+    "cars": 198,
+    "fixed": 90,
+    "median_day": 15.0,
+    "by_week": [
+     15,
+     34,
+     52,
+     69,
+     83,
+     90
+    ]
+   }
+  },
+  "repairs": 277,
+  "visits": 251,
+  "incomplete_visits": 18,
+  "wasted_trips": 13,
+  "messages": 835,
+  "advisor_tasks": 0,
+  "hours_used": 435.2,
+  "hours_capacity": 504.0,
+  "states": {
+   "done_elsewhere": 17,
+   "new": 206,
+   "no_show": 32,
+   "optout": 19,
+   "sold": 20,
+   "visited": 250
+  }
+ }
+}
