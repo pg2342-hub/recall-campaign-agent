@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -29,7 +30,14 @@ def get(url: str) -> dict:
             req = urllib.request.Request(url, headers={"User-Agent": "recall-campaign-agent (github.com/pg2342-hub)"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read())
-        except Exception as e:  # noqa: BLE001
+        except urllib.error.HTTPError as e:
+            if e.code == 400:  # NHTSA answers 400 when it has no such model-year
+                print("no data:", url)
+                return {"results": []}
+            if attempt == 3:
+                raise
+            time.sleep(2 * (attempt + 1))
+        except Exception:  # noqa: BLE001
             if attempt == 3:
                 raise
             time.sleep(2 * (attempt + 1))
