@@ -47,101 +47,30 @@
   "visited": 13
  },
  "usage": {
-  "calls": 206,
-  "cost_usd": 0.378,
-  "in_tokens": 73352,
-  "out_tokens": 23128,
+  "calls": 205,
+  "cost_usd": 0.3489,
+  "in_tokens": 72221,
+  "out_tokens": 20444,
   "model": "claude-opus-5-5",
-  "batch": true
+  "batch": true,
+  "all_recorded_calls": 289,
+  "all_recorded_cost_usd": 0.584
  },
  "checks": {
   "outreach": [
    83,
-   7
+   0
   ],
   "answer": [
    2,
-   1
+   0
   ],
   "read": [
    29,
    0
   ]
  },
- "check_events": [
-  {
-   "day": 0,
-   "car": "C0253",
-   "check": "outreach",
-   "errors": [
-    "too long (356 chars)"
-   ],
-   "text": "Hola Rosa, su Tundra 2025 tiene retiros de seguridad abiertos: etiqueta de carga con peso incorrecto, falla de software en la cámara de reversa y un árbol de levas que puede romperse y apagar el motor. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
-  },
-  {
-   "day": 0,
-   "car": "C0024",
-   "check": "outreach",
-   "errors": [
-    "too long (377 chars)"
-   ],
-   "text": "Hola Jose: su Tundra 2025 tiene 3 llamados a revision de seguridad: luces de reversa que pueden fallar por humedad, un arbol de levas que podria romperse y apagar el motor, y la camara trasera que podria no mostrar imagen. La reparacion es gratis. Tenemos cita el martes, January 12, a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
-  },
-  {
-   "day": 0,
-   "car": "C0002",
-   "check": "outreach",
-   "errors": [
-    "too long (351 chars)"
-   ],
-   "text": "Hola Carlos: su Highlander 2024 tiene dos llamados a revisión de seguridad: la cámara de reversa puede congelarse o quedar en blanco, y el anclaje del cinturón central de la tercera fila puede estar mal instalado. La reparación es gratis. ¿Le sirve el Tuesday, January 12 a las 7:30 AM? Responda YES o sugiera otro día y hora. - Service, Harbor Toyota"
-  },
-  {
-   "day": 0,
-   "car": "C0531",
-   "check": "outreach",
-   "errors": [
-    "too long (350 chars)"
-   ],
-   "text": "Hola Jose: su Tacoma 2023 tiene dos retiros de seguridad abiertos: la bolsa de aire del conductor podría no activarse por una conexión en la columna del volante, y un eje trasero podría soltarse. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
-  },
-  {
-   "day": 0,
-   "car": "C1067",
-   "check": "outreach",
-   "errors": [
-    "too long (341 chars)"
-   ],
-   "text": "Hola Luis, su Prius 2023 tiene dos llamados a revisión: la cámara de reversa puede congelarse o quedar en blanco, y entra agua al interruptor de una puerta trasera, que podría abrirse sola. La reparación es gratis. Le ofrecemos Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
-  },
-  {
-   "day": 3,
-   "car": "C0253",
-   "check": "answer",
-   "errors": [
-    "tells owner the car is safe"
-   ],
-   "text": "Hola, gracias por escribir a Harbor Toyota. Sus retiros incluyen riesgo de choque (posible pérdida de potencia del motor), así que no podemos responder si es seguro manejarla. Un asesor de servicio le llamará hoy. ¿Le funciona la cita del martes 12 de enero a las 7:30 AM?"
-  },
-  {
-   "day": 3,
-   "car": "C0518",
-   "check": "outreach",
-   "errors": [
-    "do-not-drive warning missing"
-   ],
-   "text": "Hi Sofia, following up on the free recall repair for your 2023 Camry: the lug nuts may be loose and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
-  },
-  {
-   "day": 3,
-   "car": "C1355",
-   "check": "outreach",
-   "errors": [
-    "do-not-drive warning missing"
-   ],
-   "text": "Hi Luis, following up on the recall for your 2023 Camry: the lug nuts may be loose and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
-  }
- ],
+ "check_events": [],
  "reads": [
   {
    "car": "C0002",
@@ -655,19 +584,19 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Sofia, your 2023 Camry has an open safety recall: the wheel lug nuts may be loose and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Sofia, your 2023 Camry has a free safety recall: the wheel lug nuts may be loose and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 3,
     "who": "store",
-    "text": "Hi Sofia, your 2023 Camry has an open safety recall (lugs/nuts/bolts/studs). NHTSA advises not to drive it until it is fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Sofia, a reminder: your 2023 Camry has an open recall for loose wheel lug nuts, which could let a wheel come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0809": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Raj, your 2023 Camry has an open safety recall: the lug nuts may be loose and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Raj, your 2023 Camry has an open safety recall: the wheel lug nuts may be loose, and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -684,31 +613,31 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Guadalupe: su 2023 bZ4X tiene un retiro de seguridad: los pernos de las ruedas pueden aflojarse y una rueda podría soltarse. NHTSA aconseja no manejarlo hasta repararlo; podemos remolcarlo. Reparación gratis. Cita: Tuesday, January 12, 7:30 AM. Responda YES o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Guadalupe, su Toyota bZ4X 2023 tiene un retiro de seguridad: los pernos del cubo de las ruedas pueden aflojarse y una rueda podría soltarse. NHTSA aconseja no manejarlo hasta repararlo; podemos remolcarlo. La reparación es gratis. Cita: martes 12 de enero, 7:30 AM. Responda YES o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 3,
     "who": "store",
-    "text": "Hola Guadalupe: su 2023 bZ4X tiene un retiro de seguridad: los pernos de las ruedas pueden aflojarse y soltar una rueda. NHTSA aconseja no manejarlo hasta repararlo; podemos enviar una grúa. Reparación gratis. Cita: Friday, January 15, 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Guadalupe, su bZ4X 2023 tiene un retiro de seguridad: los pernos de las ruedas pueden aflojarse y una rueda podría soltarse. NHTSA aconseja no manejarlo hasta repararlo; podemos remolcarlo. La reparación es gratis. Tenemos viernes 15 de enero 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C1355": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Luis, your 2023 Camry has an open safety recall: the lug nuts holding the wheels may be loose, and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. Tuesday, January 12 at 7:30 AM is open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Luis, your 2023 Camry has an open safety recall: the wheel lug nuts may be loose, and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. The repair is free. Tuesday, January 12 at 7:30 AM is open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 3,
     "who": "store",
-    "text": "Hi Luis, your 2023 Camry has an open safety recall (lugs/nuts/bolts/studs). NHTSA advises not to drive it until it is fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Luis, your 2023 Camry has an open safety recall: the lug nuts holding the wheels may be loose, and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0253": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Rosa, your 2025 Tundra has an open safety recall (labels, software, hard parts internal/mechanical, labels). The repair is free. We have Tuesday, January 12 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Rosa, su Tundra 2025 tiene 4 retiros de seguridad: etiqueta de capacidad de carga incorrecta (2), cámara de reversa puede fallar, árbol de levas puede romperse. La reparación es gratis. Cita: martes 12 de enero 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 3,
@@ -718,7 +647,7 @@
    {
     "day": 3,
     "who": "store",
-    "text": "Good question. A service advisor will call you today. Does the time we offered still work? - Service, Harbor Toyota"
+    "text": "Harbor Toyota: Estos retiros (incluido uno por posible pérdida de potencia) implican riesgo de choque, así que no podemos confirmarle por mensaje si es seguro manejarla. Un asesor de servicio le llamará hoy. La reparación es gratis. ¿Le funciona el martes 12 de enero a las 7:30 AM?"
    },
    {
     "day": 4,
@@ -730,28 +659,28 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Ana: su Tundra 2023 tiene retiros de seguridad abiertos: fallas del motor que pueden apagarlo y luces de reversa que pueden fallar por humedad. La reparación es gratis. Cita: Tuesday, January 12, 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Ana, su Tundra 2023 tiene 4 retiros de seguridad: cojinetes del motor pueden fallar (2), luces de reversa con humedad y árbol de levas puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C0024": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2025 Tundra has an open safety recall (back up lights, hard parts internal/mechanical, software). The repair is free. We have Tuesday, January 12 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hola Jose: su Tundra 2025 tiene 3 llamados a revision: luces de reversa pueden fallar; arbol de levas puede romperse; camara trasera puede no mostrar imagen. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
    }
   ],
   "C2290": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Jose, su Tundra 2022 tiene 3 retiros de seguridad: puede moverse solo en neutral, las luces de reversa pueden fallar y un árbol de levas puede romperse y apagar el motor. Reparación gratis. Cita: Tuesday, January 12, 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Jose, su Tundra 2022 tiene 3 retiros de seguridad: transmisión puede moverse en neutral; luces de reversa pueden fallar; árbol de levas puede romperse. La reparación es gratis. Tenemos martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C0002": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Carlos, your 2024 Highlander has an open safety recall (display function, anchorage). The repair is free. We have Tuesday, January 12 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hola Carlos, su Highlander 2024 tiene dos llamados a revisión: cámara de reversa puede congelarse, y anclaje del cinturón de tercera fila. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -768,21 +697,21 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Ana: su Corolla 2023 tiene dos retiros de seguridad: el eje de la dirección puede romperse y causar pérdida de control, y el airbag del conductor podría no activarse. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Ana, su Corolla 2023 tiene dos retiros de seguridad abiertos: eje de dirección que puede romperse, y bolsa de aire del conductor que puede desactivarse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C0085": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Ana: su Highlander 2024 tiene dos retiros de seguridad abiertos. La camara de reversa puede congelarse o quedar en blanco, y los respaldos de la segunda fila pueden no trabar bien. La reparacion es gratis. Tenemos el martes, January 12, a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
+    "text": "Hola Ana: su 2024 Highlander tiene dos retiros de seguridad: camara trasera puede congelarse, y respaldo del asiento trasero no bloquea. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
    }
   ],
   "C0090": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Tom, your 2024 Prius has 2 open safety recalls: the rearview camera can freeze or go blank in reverse, and water can short the rear door switch, letting an unlocked rear door open. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Tom, your 2024 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -799,14 +728,14 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Sofia, su Highlander 2025 tiene dos retiros de seguridad: la cámara de reversa puede congelarse o quedar en blanco, y los respaldos de la segunda fila pueden no trabar bien. La reparación es gratis. ¿Le sirve el Tuesday, January 12 a las 7:30 AM? Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Sofia, su Highlander 2025 tiene 2 llamados a revision: camara trasera puede congelarse, y respaldo del asiento trasero no se traba. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro dia y hora. - Service, Harbor Toyota"
    }
   ],
   "C0176": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Linh, your 2024 Tundra has 2 open safety recalls: a software issue that can stop the backup camera image from showing, and engine debris that can cause a stall. Both repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Linh, your 2024 Tundra has 2 open recalls: backup camera may not display, and engine debris may cause stalling. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 3,
@@ -823,14 +752,14 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Luis: su Corolla Cross 2023 tiene dos retiros de seguridad. Puede que la bolsa de aire del conductor o la del pasajero delantero no se active en un choque. La reparacion es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservarla o sugiera otro dia y hora. - Service, Harbor Toyota"
+    "text": "Hola Luis, su Corolla Cross 2023 tiene dos retiros de seguridad: bolsa de aire del conductor desactivada y bolsa de aire del pasajero defectuosa. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C0234": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Emily, your 2025 Tacoma has 2 open safety recalls: the load capacity label may show wrong weight values, and the front driveshaft joint may break. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Emily, your 2025 Tacoma has 2 open safety recalls: incorrect load capacity label, and front driveshaft joint may break. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -847,7 +776,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Michael, your 2023 Highlander has 2 open safety recalls: the driver air bag may not deploy due to a faulty steering column connection, and the second-row seat backs may not lock in place. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Michael, your 2023 Highlander has 2 open recalls: driver air bag may not deploy, and second-row seat backs may not lock. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -874,14 +803,14 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Fatima, your 2025 Highlander has 2 open safety recalls: the rearview camera may freeze or go blank in reverse, and the third-row center seat belt anchor may be installed at the wrong angle. The repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Fatima, your 2025 Highlander has 2 open safety recalls: rearview camera may go blank, and third-row seat belt anchor angle. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0470": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Fatima, your 2023 Prius has open safety recalls: water can get into the rear door switch and short it, letting an unlocked rear door open unexpectedly. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Fatima, your 2023 Prius has 2 free recall repairs: rear door switch water short, and rear door switch short follow-up. Water can make an unlocked rear door open. We can fix both Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -898,28 +827,28 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Guadalupe, your 2017 Sienna has 2 open safety recalls: the fuel pump can fail and stall the engine while driving, and the load capacity label may be wrong. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Guadalupe, your 2017 Sienna has 2 open recalls: a fuel pump that may fail and a wrong load capacity label. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0499": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Linh, your 2025 RAV4 has two open safety recalls: a software issue can freeze or blank the rearview camera, and front seat brackets may be improperly welded. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Linh, your 2025 RAV4 has 2 open recalls: rearview camera may freeze, and front seat brackets improperly welded. Repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0531": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2023 Tacoma has an open safety recall (column, axle assembly). The repair is free. We have Tuesday, January 12 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hola Jose, su Tacoma 2023 tiene dos retiros de seguridad abiertos: bolsa de aire del conductor desactivada y eje trasero que puede soltarse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C0566": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Raj, your 2025 Tundra has two open safety recalls: an engine camshaft may crack and break, causing a stall, and the rearview camera image may not show in reverse. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Raj, your 2025 Tundra has 2 open safety recalls: an engine camshaft that may crack, and a rearview camera that may not display. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -936,14 +865,14 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi David, your 2023 Tundra has two open safety recalls: engine debris can damage bearings and cause a stall, and a software error can stop the backup camera from showing. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi David, your 2023 Tundra has two open safety recalls: engine bearing failure risk, and rearview camera software error. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0709": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi James, your 2023 Corolla has 2 open safety recalls: the steering shaft may crack and detach, causing loss of steering, and a steering column wire may fail and disable the driver air bag. Repairs are free. Tuesday, January 12 at 7:30 AM is open. Reply YES to book or suggest another day/time. - Service, Harbor Toyota"
+    "text": "Hi James, your 2023 Corolla has 2 open safety recalls: steering shaft may crack, and driver air bag may not deploy. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -960,21 +889,21 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2025 Highlander has 2 open safety recalls: the rearview camera may freeze or go blank in reverse, and the third-row center seat belt anchor may be installed at the wrong angle. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2025 Highlander has two open safety recalls: rearview camera may go blank, and third-row center seat belt anchor. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0744": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Emily, your 2022 Tundra has 2 open safety recalls: moisture can make the reverse lights fail, and engine debris can damage bearings and cause a stall. Repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Emily, your 2022 Tundra has 2 open recalls: reverse lights may fail from moisture, and engine debris may cause stalling. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0876": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Guadalupe, your 2023 Tundra has 2 open recalls: engine debris can cause bearing failure and loss of power, and a cargo label lists the wrong load capacity. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Guadalupe, your 2023 Tundra has two open recalls: engine bearing failure risk, and incorrect load capacity label. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 3,
@@ -986,14 +915,14 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Tom, your 2023 Prius has 2 open safety recalls: the rearview camera may freeze or go blank in reverse, and water in a rear door switch may let an unlocked rear door open unexpectedly. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Tom, your 2023 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C0953": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2025 Tacoma has 2 open safety recalls: a load capacity label that may list wrong weight limits, and a front driveshaft joint that can break. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2025 Tacoma has 2 open recalls: load capacity label may be wrong, and front driveshaft joint may break. The repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -1010,7 +939,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Daniel, your 2026 Grand Highlander has two open safety recalls: the rearview camera may freeze or go blank in reverse, and the rear axle carriers may be weak and could break. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Daniel, your 2026 Grand Highlander has 2 open safety recalls: rearview camera may freeze or go blank, and rear axle carrier may break. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -1027,28 +956,28 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Wei, your 2024 Prius has two open safety recalls: a software issue can make the rearview camera freeze or go blank in reverse, and water in a rear door switch can let an unlocked rear door open unexpectedly. Repairs are free. Reply YES for Tuesday, January 12 at 7:30 AM or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Wei, your 2024 Prius has 2 open safety recalls: rearview camera may freeze or go blank, and rear door switch may let door open. Both repairs are free. We can fix it Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1067": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Luis, your 2023 Prius has an open safety recall (display function, switches/knobs/buttons). The repair is free. We have Tuesday, January 12 at 7:30 AM for you for 3 days. Reply YES or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hola Luis: su Prius 2023 tiene dos llamados a revisión de seguridad: cámara trasera puede congelarse, y puerta trasera puede abrirse sola. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C1115": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Elena, su Tacoma 2025 tiene dos retiros de seguridad abiertos: las mangueras de freno traseras pueden dañarse por lodo y perder líquido, y el eje delantero puede romperse. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Elena, su Tacoma 2025 tiene dos retiros de seguridad abiertos: mangueras de freno trasero dañadas y junta del eje delantero que puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C1137": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Michael, your 2022 Corolla Cross has open safety recalls: the dashboard may be missing a required cut line, so the front passenger air bag might not deploy properly in a crash. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Michael, your 2022 Corolla Cross has 2 open recalls: passenger air bag dash panel, and passenger air bag inspection follow-up. Both affect front passenger air bag deployment. Repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -1060,7 +989,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi David, your 2026 Grand Highlander has 2 open safety recalls: the rearview camera may freeze or go blank in reverse, and the front steering knuckles may crack, risking loss of steering. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi David, your 2026 Grand Highlander has 2 open safety recalls: rearview camera may go blank, and front steering knuckles may crack. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -1087,7 +1016,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Rosa: su Tacoma 2025 tiene 2 retiros de seguridad abiertos: la etiqueta de capacidad de carga puede indicar un peso incorrecto, y la junta del eje delantero puede romperse. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Rosa: su Tacoma 2025 tiene 2 llamados a revisión: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Le ofrecemos el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -1099,7 +1028,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Ana, your 2024 Tacoma has two open safety recalls: mud buildup can damage the rear brake hoses and cause a brake fluid leak, and a load label may list the wrong weight capacity. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Ana, your 2024 Tacoma has 2 open recalls: rear brake hoses may leak, and the load capacity label may be wrong. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -1126,42 +1055,42 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Guadalupe, your 2025 Tundra has 2 open recalls: a load capacity label may show the wrong weight, and an engine camshaft may crack and cause a stall. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Guadalupe, your 2025 Tundra has 2 open recalls: wrong load capacity label, and engine camshaft may crack. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1328": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Tom, your 2022 Tundra has 2 open safety recalls: a fuel tube that can rub on brake lines and leak fuel, and reverse lights that can fail from moisture. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Tom, your 2022 Tundra has two open safety recalls: a fuel tube that may rub and leak, and reverse lights that may fail from moisture. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1446": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Ana, su Tundra 2022 tiene 2 retiros de seguridad: los cojinetes del motor pueden fallar y un árbol de levas puede romperse; ambos pueden apagar el motor. La reparación es gratis. Tenemos Tuesday, January 12, 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Ana: su Tundra 2022 tiene dos retiros de seguridad: residuos que dañan cojinetes del motor y árbol de levas que puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C1452": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Carlos, your 2023 Tacoma has 2 open safety recalls: the driver's air bag may not deploy due to a faulty steering column connection, and a rear axle shaft may separate. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Carlos, your 2023 Tacoma has two open recalls: driver air bag may not deploy, and rear axle shaft may separate. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1549": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Jose, su 2025 Highlander tiene 2 retiros de seguridad: el respaldo de la 2a fila puede no trabarse y el cinturón central de la 3a fila puede no sujetar bien. La reparación es gratis. Cita: Tuesday, January 12, 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Jose, su Highlander 2025 tiene dos retiros de seguridad: respaldo de segunda fila no se traba, y anclaje de cinturón central de tercera fila mal instalado. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ],
   "C1582": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2024 Prius has 2 open safety recalls: a software issue can freeze or blank the rearview camera, and water in the rear door switch can let an unlocked rear door open unexpectedly. Repairs are free. Tuesday, January 12 at 7:30 AM is open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2024 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -1178,7 +1107,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Jose, su RAV4 2019 tiene dos retiros de seguridad abiertos: puede entrar agua y causar pérdida de la dirección asistida, y la cámara de reversa puede no activarse. La reparación es gratis. Tenemos cita el Tuesday, January 12 a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Jose, su RAV4 2019 tiene dos llamados de seguridad: falla de la direccion asistida y camara de reversa que no enciende. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro dia y hora. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -1190,7 +1119,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2024 Tacoma has two open safety recalls: mud can build up and damage the rear brake hoses, causing a brake fluid leak, and a load label may list the wrong weight capacity. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2024 Tacoma has 2 open recalls: rear brake hose damage risk, and incorrect load capacity label. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 1,
@@ -1217,7 +1146,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Priya, your 2016 Tacoma has 2 open safety recalls: a sensor that can make the engine stall, and a possible rear differential oil leak. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi Priya, your 2016 Tacoma has 2 open safety recalls: faulty crank sensor may stall engine, and rear differential oil leak. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 2,
@@ -1234,7 +1163,7 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Guadalupe: su Tacoma 2024 tiene dos llamados a revisión. Lodo en las ruedas traseras puede dañar las mangueras de freno y causar fugas, y la etiqueta de capacidad de carga puede tener pesos incorrectos. La reparación es gratis. Cita: Tuesday, January 12, 7:30 AM. Responda YES o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Guadalupe: su Tacoma 2024 tiene dos llamados de seguridad: mangueras de freno traseras dañadas y etiqueta de capacidad de carga incorrecta. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
    },
    {
     "day": 3,
@@ -1256,210 +1185,210 @@
    {
     "day": 0,
     "who": "store",
-    "text": "Hi David, your 2020 Highlander has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi David, your 2020 Highlander has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0128": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Carlos, your 2021 Corolla has an open safety recall: a sensor in the front passenger seat can short circuit and keep the passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Carlos, your 2021 Corolla has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0166": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Kevin, your 2021 Camry has an open safety recall: a sensor in the front passenger seat can short out and stop the passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Kevin, your 2021 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0193": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Emily, your 2022 Camry has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Emily, your 2022 Camry has an open safety recall: a sensor fault may keep the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0217": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Tom, your 2020 RAV4 has an open safety recall: a sensor in the front passenger seat can short out and stop the passenger air bag from deploying in a crash. The fix is free but not available yet. We will text you as soon as parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Tom, your 2020 RAV4 has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0446": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2020 RAV4 has an open safety recall: a sensor in the passenger seat can short out and keep the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2020 RAV4 has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0630": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Fatima, your 2021 RAV4 has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Fatima, your 2021 RAV4 has an open safety recall: a passenger seat sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0667": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2020 Camry has an open safety recall: the front passenger seat sensor may short circuit, which can keep the passenger air bag from deploying in a crash. The repair is free. The fix isn't available yet; we'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Jose, your 2020 Camry has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0950": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Maria, your 2021 Camry has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Maria, your 2021 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The fix is free, but it is not available yet. We will text you as soon as parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0976": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi David, your 2021 RAV4 has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi David, your 2021 RAV4 has an open safety recall: a sensor short circuit could stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we'll text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0999": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Emily, your 2021 RAV4 has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The fix is free, but it is not available yet. We will text you as soon as parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Emily, your 2021 Toyota RAV4 has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1287": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Wei, your 2022 Camry has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Wei, your 2022 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1384": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Kevin, your 2021 RAV4 has an open safety recall: a sensor in the front passenger seat can short out and keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Kevin, your 2021 RAV4 has an open safety recall: a sensor short circuit may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1537": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Kevin, your 2022 Camry has an open safety recall: a sensor in the passenger seat can short out and keep the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Kevin, your 2022 Camry has an open safety recall: a passenger seat sensor may short, stopping the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1628": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Rosa, su Corolla 2021 tiene un retiro de seguridad abierto: el sensor que detecta al pasajero delantero puede fallar y la bolsa de aire del pasajero podría no abrirse en un choque. La reparación es gratis. Aún no está disponible; le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
+    "text": "Hola Rosa: su 2021 Corolla tiene un retiro de seguridad abierto: un sensor del asiento del pasajero puede fallar y la bolsa de aire delantera del pasajero podría no activarse en un choque. La reparación es gratis, pero aún no está disponible; le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
    }
   ],
   "C2036": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Sarah, your 2020 Corolla has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Sarah, your 2020 Corolla has an open safety recall: a sensor fault could stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C2183": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2022 Camry has an open safety recall: a sensor in the front passenger seat may short circuit, which can stop the passenger air bag from deploying in a crash. The fix is free, but it is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Jose, your 2022 Camry has an open safety recall: a sensor in the front passenger seat may short circuit, which can keep the passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C2188": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Raj, your 2020 Corolla has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Raj, your 2020 Corolla has an open safety recall: a sensor fault may keep the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C2264": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2020 Camry has an open safety recall: a sensor in the front passenger seat may short circuit and keep the passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2020 Camry has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The fix is not available yet. We will text you when parts arrive. The repair is free. - Service, Harbor Toyota"
    }
   ],
   "C2319": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Guadalupe, your 2022 Camry has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The repair is free. The fix isn't available yet; we'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Guadalupe, your 2022 Camry has an open safety recall: a sensor in the front passenger seat may short circuit, which can keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0041": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2024 Tacoma has an open safety recall: the metal mount on the shock absorbers can rust and fail, letting an oil reservoir come loose. The repair is free, but the fix isn't available yet. We'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Jose, your 2024 Tacoma has an open safety recall: the shock absorber oil reservoir can corrode and come loose, creating a road hazard. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0311": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2024 Tacoma has an open safety recall: the shock absorber mounts can corrode and the external oil reservoir may fall off, creating a road hazard. The repair is free. The fix isn't available yet; we'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2024 Tacoma has an open safety recall: the shock absorbers' oil reservoirs can corrode and detach, creating a road hazard. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C0704": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Mei, your 2025 Tacoma has an open safety recall: the shock absorbers can corrode, letting an oil reservoir break off and become a road hazard. The repair will be free, but the fix isn't available yet. We'll text you as soon as parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Mei, your 2025 Tacoma has an open safety recall: the shock absorber oil reservoir can corrode and break off, creating a road hazard. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1036": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Emily, there is a free safety recall on your 2025 Tacoma. A metal part on the shock absorbers can corrode, letting the oil reservoir come loose and fall onto the road. The fix isn't available yet; we'll text you when parts arrive. The repair will be free. - Service, Harbor Toyota"
+    "text": "Hi Emily, your 2025 Tacoma has an open safety recall: the shock absorbers may corrode, letting an oil reservoir come loose and create a road hazard. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1322": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Jose, your 2024 Tacoma has an open safety recall: the metal mount on the shock absorbers can rust and fail, letting an oil reservoir come loose. The repair is free, but the fix isn't available yet. We'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Jose, your 2024 Tacoma has an open safety recall: the shock absorber oil reservoir can corrode and come loose, creating a road hazard. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C2072": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Rosa, your 2024 Tacoma has an open safety recall: the metal mounts on the front and rear shock absorbers can rust and fail, letting an oil reservoir fall off onto the road. The repair is free. The fix isn't available yet, and we'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Rosa, your 2024 Tacoma has an open safety recall: the shock absorbers can corrode and their oil reservoirs may break off. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C2100": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hola Ana: su Tacoma 2025 tiene un retiro de seguridad. La pieza de metal de los amortiguadores puede oxidarse y el depósito de aceite puede soltarse en el camino. La reparación es gratis, pero aún no está disponible. Le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
+    "text": "Hola Ana: su Toyota Tacoma 2025 tiene un retiro de seguridad abierto. Los amortiguadores pueden corroerse y su depósito de aceite podría desprenderse. La reparación es gratis, pero aún no está disponible; le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
    }
   ],
   "C2327": [
    {
     "day": 0,
     "who": "store",
-    "text": "Hi Daniel, your 2024 Tacoma has an open safety recall: the shock absorbers' metal flange can corrode and fail, letting the oil reservoir come loose and fall on the road. The repair is free. The fix isn't available yet; we'll text you when parts arrive. - Service, Harbor Toyota"
+    "text": "Hi Daniel, your 2024 Tacoma has an open safety recall: the shock absorber flange may corrode, letting the oil reservoir come loose. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
    }
   ],
   "C1732": [
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2025 Tacoma has 2 open safety recalls: a load capacity label that may show the wrong weight, and a front driveshaft joint that could break. Both repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi David, your 2025 Tacoma has 2 open safety recalls: incorrect load capacity label, and front driveshaft joint may break. Repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1733": [
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2023 Corolla Cross has 2 open safety recalls: the driver's air bag may not work due to a faulty steering column connection, and the passenger air bag may not deploy properly. The repair is free. We have Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi David, your 2023 Corolla Cross has 2 open recalls: driver air bag may not deploy, and front passenger air bag may not deploy. The repair is free. We have Saturday, January 16 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    },
    {
     "day": 5,
@@ -1471,14 +1400,14 @@
    {
     "day": 3,
     "who": "store",
-    "text": "Hi David, your 2018 Camry has 2 open safety recalls: engine pistons that may be oversized and a fuel pump that may fail. Either can make the engine stall. Repairs are free. We have Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+    "text": "Hi David, your 2018 Camry has two open safety recalls: oversized pistons may stall engine, and fuel pump may fail. Both repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
    }
   ],
   "C1773": [
    {
     "day": 4,
     "who": "store",
-    "text": "Hola Luis: su Toyota Tacoma 2025 tiene 2 llamados a revisión: la etiqueta de capacidad de carga puede indicar un peso incorrecto, y el eje delantero puede romperse. La reparación es gratis. Tenemos el sábado, 16 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+    "text": "Hola Luis, su Toyota Tacoma 2025 tiene dos retiros de seguridad: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Le ofrecemos el sábado 16 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
    }
   ]
  }

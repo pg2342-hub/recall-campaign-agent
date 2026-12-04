@@ -2812,5 +2812,1003 @@
   "out_tokens": 145,
   "cost_usd": 0.004984,
   "batch_seconds": 61
+ },
+ "554590b980147730": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Rav4\"}",
+  "out": {
+   "text": "Hi Mei, your 2020 RAV4 has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 99,
+  "cost_usd": 0.001728,
+  "batch_seconds": 202
+ },
+ "b2578bad868fa63e": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tundra and Lexus LX600 vehicles equipped with a V35A engine.  Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}, {\"consequence\": \"A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Tundra, Tundra Hybrid, and 2023-2025 Sequoia Hybrid vehicles. A software error may cause the rearview image not to display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Tundra\"}",
+  "out": {
+   "text": "Hi David, your 2023 Tundra has two open safety recalls: engine bearing failure risk, and rearview camera software error. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 547,
+  "out_tokens": 108,
+  "cost_usd": 0.002174,
+  "batch_seconds": 202
+ },
+ "d12a8a1d95f15ec3": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"es\", \"offered_slot\": null, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hola Ana: su Toyota Tacoma 2025 tiene un retiro de seguridad abierto. Los amortiguadores pueden corroerse y su depósito de aceite podría desprenderse. La reparación es gratis, pero aún no está disponible; le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 272,
+  "out_tokens": 132,
+  "cost_usd": 0.001864,
+  "batch_seconds": 202
+ },
+ "c75be33fa3c3c120": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Carlos\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}, {\"consequence\": \"Axle shaft separation can cause a loss of vehicle stability and brake performance, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"axle assembly\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturer (Toyota) is recalling certain 2022-2023 Tacoma vehicles.  The axle shaft sub-assembly may separate from the axle housing due to debris causing improperly secured fasteners.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Tacoma\"}",
+  "out": {
+   "text": "Hi Carlos, your 2023 Tacoma has two open recalls: driver air bag may not deploy, and rear axle shaft may separate. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 615,
+  "out_tokens": 114,
+  "cost_usd": 0.00237,
+  "batch_seconds": 202
+ },
+ "c12fbd74a717c78c": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A seat back that fails to lock may not properly restrain an occupant during a crash, increasing the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"recliner\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Highlander and Highlander Hybrid vehicles. The second-row seat backs may fail to lock into position during seat back adjustment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Highlander\"}",
+  "out": {
+   "text": "Hola Ana: su 2024 Highlander tiene dos retiros de seguridad: camara trasera puede congelarse, y respaldo del asiento trasero no bloquea. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 561,
+  "out_tokens": 139,
+  "cost_usd": 0.002512,
+  "batch_seconds": 202
+ },
+ "729371ec52a3aa61": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Camry\"}",
+  "out": {
+   "text": "Hi Mei, your 2020 Camry has an open safety recall: a sensor in the front passenger seat can short out, which may stop the passenger air bag from deploying in a crash. The fix is not available yet. We will text you when parts arrive. The repair is free. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 106,
+  "cost_usd": 0.001796,
+  "batch_seconds": 202
+ },
+ "cdf02606bdf75e93": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of power steering assist could increase steering effort at low vehicle speeds, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"electric power assist system\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2019-2020 RAV4 and 2020 RAV4 Hybrid vehicles equipped with electric power steering (EPS).  Water may enter through the steering gear box cover and cause a loss of electric power steering assist.\"}, {\"consequence\": \"If the backup camera system does not activate and the driver does not check his/her surroundings while reversing, there is an increased risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"camera\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2019 RAV4 and RAV4 Hybrid vehicles.  Due to a damaged electrical connector, the back-up camera may not activate when the vehicle is in reverse.  As such, these vehicles fail to comply to Federal Motor Safety Standard (FMVSS) number 111, \\\"Rearview Mirrors.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2019 Rav4\"}",
+  "out": {
+   "text": "Hola Jose, su RAV4 2019 tiene dos llamados de seguridad: falla de la direccion asistida y camara de reversa que no enciende. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro dia y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 542,
+  "out_tokens": 133,
+  "cost_usd": 0.002414,
+  "batch_seconds": 202
+ },
+ "a1e996fd5d325e56": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Carlos\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A seat belt that does not properly restrain an occupant increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"anchorage\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Highlander and Highlander Hybrid vehicles. The third row center seat belt roof anchor may have been installed at an incorrect angle, preventing the seat belt from properly restraining the occupant.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Highlander\"}",
+  "out": {
+   "text": "Hola Carlos, su Highlander 2024 tiene dos llamados a revisión: cámara de reversa puede congelarse, y anclaje del cinturón de tercera fila. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 578,
+  "out_tokens": 138,
+  "cost_usd": 0.002536,
+  "batch_seconds": 202
+ },
+ "8522d295d6aca11e": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel detaching from a moving vehicle can result in a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"hub\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Subaru Solterra and Toyota BZ4X vehicles.  The hub bolts on the wheels may loosen, causing a wheel to detach from the vehicle after low-mileage use.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Bz4X\"}",
+  "out": {
+   "text": "Guadalupe, su Toyota bZ4X 2023 tiene un retiro de seguridad: los pernos del cubo de las ruedas pueden aflojarse y una rueda podría soltarse. NHTSA aconseja no manejarlo hasta repararlo; podemos remolcarlo. La reparación es gratis. Cita: martes 12 de enero, 7:30 AM. Responda YES o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 303,
+  "out_tokens": 169,
+  "cost_usd": 0.002296,
+  "batch_seconds": 202
+ },
+ "cebb644f8f031132": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"Unexpected vehicle movement can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"automatic transmission\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Tundra, Tundra Hybrid, Lexus LX600, and 2023-2024 Sequoia Hybrid vehicles.  Unexpected vehicle movement may occur when the vehicle is in neutral and the brakes are not applied.\"}, {\"consequence\": \"Reverse light failure may reduce visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"back up lights\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Toyota Tundra and Tundra Hybrid vehicles. Moisture may enter the reverse light assemblies and cause a light failure.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Tundra\"}",
+  "out": {
+   "text": "Hola Jose, su Tundra 2022 tiene 3 retiros de seguridad: transmisión puede moverse en neutral; luces de reversa pueden fallar; árbol de levas puede romperse. La reparación es gratis. Tenemos martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 684,
+  "out_tokens": 706,
+  "cost_usd": 0.008428,
+  "batch_seconds": 202
+ },
+ "b396a11111d4a383": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"fuel pump\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2018-2019 4Runner, 2019-2020 Avalon, 2019 Corolla Hatchback, 2017-2019 Highlander, 2018-2020 Camry, 2020 Corolla, 2018-2019 Land Cruiser, 2017-2020 Tacoma, 2019-2020 RAV4, 2019-2020 Sequoia, 2017-2020 Sienna, 2019-2020 Tundra, 2018-2020 Lexus ES350, 2017 Lexus GS200t, 2017-2019 Lexus GS350, 2019 Lexus GS300, 2018-2020 Lexus LC500h, 2019-2020 Lexus LS500, 2018-2019 Lexus GX460, 2017 Lexus IS200t, 2019 Lexus IS300, 2019 Lexus IS350, 2018-2020 Lexus LC500, 2018 Lexus LS500, 2019 Lexus LS500h, 2018-2019 Lexus LX570, 2017 Lexus \"}, {\"consequence\": \"An incorrect load information label can result in the operator overloading the vehicle and increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2017-2018 Toyota 4Runner and Tundra, 2018 Toyota Highlander, RAV4 and Lexus GX460 and 2017 Toyota Sienna and Tacoma vehicles.  These vehicles may have incorrect load carrying capacity modification labels.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2017 Sienna\"}",
+  "out": {
+   "text": "Hi Guadalupe, your 2017 Sienna has 2 open recalls: a fuel pump that may fail and a wrong load capacity label. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 852,
+  "out_tokens": 117,
+  "cost_usd": 0.002874,
+  "batch_seconds": 202
+ },
+ "9677da9ff79bffe2": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Maria\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Camry\"}",
+  "out": {
+   "text": "Hi Maria, your 2021 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The fix is free, but it is not available yet. We will text you as soon as parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 98,
+  "cost_usd": 0.001716,
+  "batch_seconds": 202
+ },
+ "158ba94bb7a03106": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"James\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A steering shaft that detaches can result in a loss of steering control, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"steering\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Corolla and Corolla Hybrid vehicles.  Due to cracks developed during the manufacturing process, the steering intermediate shaft assembly may fracture and possibly result in the shaft detaching from the steering column.\"}, {\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Corolla\"}",
+  "out": {
+   "text": "Hi James, your 2023 Corolla has 2 open safety recalls: steering shaft may crack, and driver air bag may not deploy. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 627,
+  "out_tokens": 113,
+  "cost_usd": 0.002384,
+  "batch_seconds": 202
+ },
+ "11fc49da4c8772ce": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Camry\"}",
+  "out": {
+   "text": "Hi Guadalupe, your 2022 Camry has an open safety recall: a sensor in the front passenger seat may short circuit, which can keep the passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 371,
+  "out_tokens": 111,
+  "cost_usd": 0.001852,
+  "batch_seconds": 202
+ },
+ "ae9cd0b78dc1a852": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Linh\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Tundra, Tundra Hybrid, and 2023-2025 Sequoia Hybrid vehicles. A software error may cause the rearview image not to display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Toyota Tundra, Lexus LX, and 2024 Lexus GX vehicles equipped with a V35A engine. Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tundra\"}",
+  "out": {
+   "text": "Hi Linh, your 2024 Tundra has 2 open recalls: backup camera may not display, and engine debris may cause stalling. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 562,
+  "out_tokens": 112,
+  "cost_usd": 0.002244,
+  "batch_seconds": 202
+ },
+ "b7db3d3b0d3949d5": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Kevin\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Camry\"}",
+  "out": {
+   "text": "Hi Kevin, your 2022 Camry has an open safety recall: a passenger seat sensor may short, stopping the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 104,
+  "cost_usd": 0.001778,
+  "batch_seconds": 202
+ },
+ "d1ee2377e51c204b": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Rosa\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Rosa, your 2024 Tacoma has an open safety recall: the shock absorbers can corrode and their oil reservoirs may break off. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 273,
+  "out_tokens": 98,
+  "cost_usd": 0.001526,
+  "batch_seconds": 202
+ },
+ "c496c6f46f8466ff": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Raj\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"lugs/nuts/bolts/studs\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles.  The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Camry\"}",
+  "out": {
+   "text": "Hi Raj, your 2023 Camry has an open safety recall: the wheel lug nuts may be loose, and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 302,
+  "out_tokens": 136,
+  "cost_usd": 0.001964,
+  "batch_seconds": 202
+ },
+ "4a7592198ff2d050": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Daniel\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A broken rear axle carrier can cause a sudden loss of vehicle stability and control, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"axle assembly\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 Lexus TX Plug-In Hybrid, TX Hybrid, TX, Toyota Grand Highlander Hybrid, and Grand Highlander vehicles. The rear axle carriers may have been manufactured with insufficient material strength and could break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2026 Grand Highlander\"}",
+  "out": {
+   "text": "Hi Daniel, your 2026 Grand Highlander has 2 open safety recalls: rearview camera may freeze or go blank, and rear axle carrier may break. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 610,
+  "out_tokens": 123,
+  "cost_usd": 0.00245,
+  "batch_seconds": 202
+ },
+ "a8ea95bca08e62ca": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Priya\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An engine stall may increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"engine\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2016-2017 Tacoma vehicles equipped with a six-cylinder engine.  The affected vehicles have a crank position sensor that may malfunction, potentially resulting in an engine stall.\"}, {\"consequence\": \"If the vehicle is operated with an insufficient amount of oil in the rear differential, the differential may seize and cause a loss of control, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"differential unit\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2016-2017 Tacoma vehicles.  Oil may leak from the area where the rear differential carrier is assembled to rear axle housing.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2016 Tacoma\"}",
+  "out": {
+   "text": "Hi Priya, your 2016 Tacoma has 2 open safety recalls: faulty crank sensor may stall engine, and rear differential oil leak. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 458,
+  "out_tokens": 119,
+  "cost_usd": 0.002106,
+  "batch_seconds": 202
+ },
+ "d6ebe3dab6392b82": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Michael\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}, {\"consequence\": \"A seat back that fails to lock may not properly restrain an occupant during a crash, increasing the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"recliner\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Highlander and Highlander Hybrid vehicles. The second-row seat backs may fail to lock into position during seat back adjustment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Highlander\"}",
+  "out": {
+   "text": "Hi Michael, your 2023 Highlander has 2 open recalls: driver air bag may not deploy, and second-row seat backs may not lock. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 605,
+  "out_tokens": 116,
+  "cost_usd": 0.00237,
+  "batch_seconds": 202
+ },
+ "3c64974da8c28c17": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Wei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius Prime, 2023-2026 Prius, and 2025-2026 Prius Plug-in Hybrid vehicles. Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Prius\"}",
+  "out": {
+   "text": "Hi Wei, your 2024 Prius has 2 open safety recalls: rearview camera may freeze or go blank, and rear door switch may let door open. Both repairs are free. We can fix it Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 601,
+  "out_tokens": 120,
+  "cost_usd": 0.002402,
+  "batch_seconds": 202
+ },
+ "592438360fc57969": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Kevin\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Camry\"}",
+  "out": {
+   "text": "Hi Kevin, your 2021 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 98,
+  "cost_usd": 0.001718,
+  "batch_seconds": 202
+ },
+ "cd791dca2e6394e5": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Mei, your 2024 Tacoma has an open safety recall: the shock absorbers' oil reservoirs can corrode and detach, creating a road hazard. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 272,
+  "out_tokens": 104,
+  "cost_usd": 0.001584,
+  "batch_seconds": 202
+ },
+ "304bb01d7ee09a23": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"followup\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 15\", \"day\": \"Friday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Luis\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"lugs/nuts/bolts/studs\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles.  The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Camry\"}",
+  "out": {
+   "text": "Hi Luis, your 2023 Camry has an open safety recall: the lug nuts holding the wheels may be loose, and a wheel could come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 300,
+  "out_tokens": 137,
+  "cost_usd": 0.00197,
+  "batch_seconds": 202
+ },
+ "a6ef72810796a111": {
+  "kind": "answer",
+  "input": "{\"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"question\": \"Is it safe to drive it in the meantime?\", \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Tundra, Tundra Hybrid, and 2023-2025 Sequoia Hybrid vehicles. A software error may cause the rearview image not to display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}, {\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"store_notes\": {\"cost\": \"Recall repairs are free to the owner.\", \"duration\": \"Shop estimate: about 4.2 hours of work.\", \"loaner\": \"Loaners are not guaranteed; an advisor confirms them by phone.\"}, \"vehicle\": \"2025 Tundra\"}",
+  "out": {
+   "text": "Harbor Toyota: Estos retiros (incluido uno por posible pérdida de potencia) implican riesgo de choque, así que no podemos confirmarle por mensaje si es seguro manejarla. Un asesor de servicio le llamará hoy. La reparación es gratis. ¿Le funciona el martes 12 de enero a las 7:30 AM?",
+   "handoff": true,
+   "tells_not_to_drive": false
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 1766,
+  "out_tokens": 149,
+  "cost_usd": 0.005022,
+  "batch_seconds": 202
+ },
+ "b35bc79614f420d1": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Luis\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving or during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius and Prius Prime vehicles.  Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Prius\"}",
+  "out": {
+   "text": "Hola Luis: su Prius 2023 tiene dos llamados a revisión de seguridad: cámara trasera puede congelarse, y puerta trasera puede abrirse sola. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 577,
+  "out_tokens": 139,
+  "cost_usd": 0.002544,
+  "batch_seconds": 202
+ },
+ "37d1d03c94a39829": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Sofia\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A seat back that fails to lock may not properly restrain an occupant during a crash, increasing the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"recliner\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Highlander and Highlander Hybrid vehicles. The second-row seat backs may fail to lock into position during seat back adjustment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Highlander\"}",
+  "out": {
+   "text": "Hola Sofia, su Highlander 2025 tiene 2 llamados a revision: camara trasera puede congelarse, y respaldo del asiento trasero no se traba. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro dia y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 562,
+  "out_tokens": 139,
+  "cost_usd": 0.002514,
+  "batch_seconds": 202
+ },
+ "2fcc65b86e677b64": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 16\", \"day\": \"Saturday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}, {\"consequence\": \"An air bag that does not deploy as intended increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"frontal\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Corolla Cross vehicles that were previously inspected at a dealership under recall 23V-384.  The instrument panel may have been produced without the required perforation, which could result in the front-passenger air bag not deploying properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occupant Crash Protection.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Corolla Cross\"}",
+  "out": {
+   "text": "Hi David, your 2023 Corolla Cross has 2 open recalls: driver air bag may not deploy, and front passenger air bag may not deploy. The repair is free. We have Saturday, January 16 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 678,
+  "out_tokens": 116,
+  "cost_usd": 0.002516,
+  "batch_seconds": 202
+ },
+ "ec35d802a96a46f8": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"followup\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 15\", \"day\": \"Friday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Sofia\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"lugs/nuts/bolts/studs\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles.  The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Camry\"}",
+  "out": {
+   "text": "Hi Sofia, a reminder: your 2023 Camry has an open recall for loose wheel lug nuts, which could let a wheel come off. NHTSA advises not to drive it until fixed; we can arrange a tow. The repair is free. We have Friday, January 15 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 301,
+  "out_tokens": 136,
+  "cost_usd": 0.001962,
+  "batch_seconds": 202
+ },
+ "228d05c9742f4227": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"es\", \"offered_slot\": null, \"owner_first_name\": \"Rosa\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Corolla\"}",
+  "out": {
+   "text": "Hola Rosa: su 2021 Corolla tiene un retiro de seguridad abierto: un sensor del asiento del pasajero puede fallar y la bolsa de aire delantera del pasajero podría no activarse en un choque. La reparación es gratis, pero aún no está disponible; le enviaremos un mensaje cuando lleguen las piezas. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 370,
+  "out_tokens": 142,
+  "cost_usd": 0.00216,
+  "batch_seconds": 202
+ },
+ "18ba9a1d405e6b2c": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tundra and Lexus LX600 vehicles equipped with a V35A engine.  Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Tundra\"}",
+  "out": {
+   "text": "Hola Ana: su Tundra 2022 tiene dos retiros de seguridad: residuos que dañan cojinetes del motor y árbol de levas que puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 494,
+  "out_tokens": 137,
+  "cost_usd": 0.002358,
+  "batch_seconds": 202
+ },
+ "fcf61c6d61f2b62c": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Jose, your 2024 Tacoma has an open safety recall: the shock absorber oil reservoir can corrode and come loose, creating a road hazard. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 272,
+  "out_tokens": 102,
+  "cost_usd": 0.001564,
+  "batch_seconds": 202
+ },
+ "b77234742436e253": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"Reverse light failure may reduce visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"back up lights\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Toyota Tundra and Tundra Hybrid vehicles. Moisture may enter the reverse light assemblies and cause a light failure.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}, {\"consequence\": \"A rearview camera image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra and Tundra Hybrid vehicles equipped with a Panoramic View Monitor (PVM) system. The rearview camera image may not display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tundra\"}",
+  "out": {
+   "text": "Hola Jose: su Tundra 2025 tiene 3 llamados a revision: luces de reversa pueden fallar; arbol de levas puede romperse; camara trasera puede no mostrar imagen. La reparacion es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro dia y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 740,
+  "out_tokens": 149,
+  "cost_usd": 0.00297,
+  "batch_seconds": 202
+ },
+ "5b146638ec4ed326": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Emily\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hi Emily, your 2025 Tacoma has an open safety recall: the shock absorbers may corrode, letting an oil reservoir come loose and create a road hazard. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 272,
+  "out_tokens": 105,
+  "cost_usd": 0.001594,
+  "batch_seconds": 202
+ },
+ "a4c85f53979bee44": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Kevin\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Rav4\"}",
+  "out": {
+   "text": "Hi Kevin, your 2021 RAV4 has an open safety recall: a sensor short circuit may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 370,
+  "out_tokens": 102,
+  "cost_usd": 0.00176,
+  "batch_seconds": 202
+ },
+ "886727c668e496c5": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tundra and Lexus LX600 vehicles equipped with a V35A engine.  Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}, {\"consequence\": \"Reverse light failure may reduce visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"back up lights\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Toyota Tundra and Tundra Hybrid vehicles. Moisture may enter the reverse light assemblies and cause a light failure.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Toyota Tundra, Lexus LX, and 2024 Lexus GX vehicles equipped with a V35A engine. Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Tundra\"}",
+  "out": {
+   "text": "Ana, su Tundra 2023 tiene 4 retiros de seguridad: cojinetes del motor pueden fallar (2), luces de reversa con humedad y árbol de levas puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 880,
+  "out_tokens": 673,
+  "cost_usd": 0.00849,
+  "batch_seconds": 202
+ },
+ "5e0d7dcb4acd4ffe": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"16 de enero\", \"day\": \"sábado\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Luis\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hola Luis, su Toyota Tacoma 2025 tiene dos retiros de seguridad: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Le ofrecemos el sábado 16 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 684,
+  "out_tokens": 145,
+  "cost_usd": 0.002818,
+  "batch_seconds": 202
+ },
+ "60c6f273e8ea2f79": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Fatima\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A seat belt that does not properly restrain an occupant increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"anchorage\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Highlander and Highlander Hybrid vehicles. The third row center seat belt roof anchor may have been installed at an incorrect angle, preventing the seat belt from properly restraining the occupant.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Highlander\"}",
+  "out": {
+   "text": "Hi Fatima, your 2025 Highlander has 2 open safety recalls: rearview camera may go blank, and third-row seat belt anchor angle. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 579,
+  "out_tokens": 118,
+  "cost_usd": 0.002338,
+  "batch_seconds": 202
+ },
+ "e4c95c342a2d775f": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Raj\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Corolla\"}",
+  "out": {
+   "text": "Hi Raj, your 2020 Corolla has an open safety recall: a sensor fault may keep the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 98,
+  "cost_usd": 0.001718,
+  "batch_seconds": 202
+ },
+ "1e18500191c3b2ee": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A steering shaft that detaches can result in a loss of steering control, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"steering\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Corolla and Corolla Hybrid vehicles.  Due to cracks developed during the manufacturing process, the steering intermediate shaft assembly may fracture and possibly result in the shaft detaching from the steering column.\"}, {\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Corolla\"}",
+  "out": {
+   "text": "Hola Ana, su Corolla 2023 tiene dos retiros de seguridad abiertos: eje de dirección que puede romperse, y bolsa de aire del conductor que puede desactivarse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 628,
+  "out_tokens": 146,
+  "cost_usd": 0.002716,
+  "batch_seconds": 202
+ },
+ "000dec7633b8ae3b": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Ana\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A brake fluid leak can reduce braking ability and increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hoses\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Tacoma 4-wheel drive vehicles.  The rear brake hoses can be damaged if mud and dirt builds up inside the rear wheels.  This can result in a brake fluid leak.\"}, {\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Ana, your 2024 Tacoma has 2 open recalls: rear brake hoses may leak, and the load capacity label may be wrong. The repair is free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 664,
+  "out_tokens": 116,
+  "cost_usd": 0.002488,
+  "batch_seconds": 202
+ },
+ "38a2e2c2ce1240c7": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Sarah\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Corolla\"}",
+  "out": {
+   "text": "Hi Sarah, your 2020 Corolla has an open safety recall: a sensor fault could stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 370,
+  "out_tokens": 99,
+  "cost_usd": 0.00173,
+  "batch_seconds": 202
+ },
+ "14a4a002b0035caa": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Sofia\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"lugs/nuts/bolts/studs\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles.  The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Camry\"}",
+  "out": {
+   "text": "Hi Sofia, your 2023 Camry has a free safety recall: the wheel lug nuts may be loose and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 303,
+  "out_tokens": 129,
+  "cost_usd": 0.001896,
+  "batch_seconds": 202
+ },
+ "4c09f93852af716e": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Tom\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A fuel leak in the presence of an ignition source can increase the risk of a fire.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hoses\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tundra and Tundra Hybrid vehicles.  The plastic fuel tube routed near metallic brake lines may chafe against the brake lines and become damaged, possibly resulting in a fuel leak.\"}, {\"consequence\": \"Reverse light failure may reduce visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"back up lights\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Toyota Tundra and Tundra Hybrid vehicles. Moisture may enter the reverse light assemblies and cause a light failure.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Tundra\"}",
+  "out": {
+   "text": "Hi Tom, your 2022 Tundra has two open safety recalls: a fuel tube that may rub and leak, and reverse lights that may fail from moisture. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 483,
+  "out_tokens": 122,
+  "cost_usd": 0.002186,
+  "batch_seconds": 202
+ },
+ "34cf8a083cf1806f": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Fatima\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A door that unexpectedly opens while the vehicle is moving or during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius and Prius Prime vehicles.  Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius Prime, 2023-2026 Prius, and 2025-2026 Prius Plug-in Hybrid vehicles. Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Prius\"}",
+  "out": {
+   "text": "Hi Fatima, your 2023 Prius has 2 free recall repairs: rear door switch water short, and rear door switch short follow-up. Water can make an unlocked rear door open. We can fix both Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 505,
+  "out_tokens": 122,
+  "cost_usd": 0.00223,
+  "batch_seconds": 202
+ },
+ "72c5d607878a3d2f": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Emily\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"Reverse light failure may reduce visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"back up lights\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Toyota Tundra and Tundra Hybrid vehicles. Moisture may enter the reverse light assemblies and cause a light failure.\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Toyota Tundra, Lexus LX, and 2024 Lexus GX vehicles equipped with a V35A engine. Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Tundra\"}",
+  "out": {
+   "text": "Hi Emily, your 2022 Tundra has 2 open recalls: reverse lights may fail from moisture, and engine debris may cause stalling. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 502,
+  "out_tokens": 118,
+  "cost_usd": 0.002184,
+  "batch_seconds": 202
+ },
+ "d12e8e86bc41fd87": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Rav4\"}",
+  "out": {
+   "text": "Hi David, your 2021 RAV4 has an open safety recall: a sensor short circuit could stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we'll text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 367,
+  "out_tokens": 100,
+  "cost_usd": 0.001734,
+  "batch_seconds": 202
+ },
+ "3658fe2841708341": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Luis\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"lugs/nuts/bolts/studs\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles.  The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Camry\"}",
+  "out": {
+   "text": "Hi Luis, your 2023 Camry has an open safety recall: the wheel lug nuts may be loose, and a wheel could come off. NHTSA advises not driving it until fixed; we can arrange a tow. The repair is free. Tuesday, January 12 at 7:30 AM is open. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 302,
+  "out_tokens": 135,
+  "cost_usd": 0.001954,
+  "batch_seconds": 202
+ },
+ "85ddfb3278ec5508": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A seat belt that does not properly restrain an occupant increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"anchorage\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Highlander and Highlander Hybrid vehicles. The third row center seat belt roof anchor may have been installed at an incorrect angle, preventing the seat belt from properly restraining the occupant.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Highlander\"}",
+  "out": {
+   "text": "Hi Mei, your 2025 Highlander has two open safety recalls: rearview camera may go blank, and third-row center seat belt anchor. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 578,
+  "out_tokens": 114,
+  "cost_usd": 0.002296,
+  "batch_seconds": 202
+ },
+ "88f0456809d58db0": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Rosa\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Tundra, Tundra Hybrid, and 2023-2025 Sequoia Hybrid vehicles. A software error may cause the rearview image not to display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}, {\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tundra\"}",
+  "out": {
+   "text": "Rosa, su Tundra 2025 tiene 4 retiros de seguridad: etiqueta de capacidad de carga incorrecta (2), cámara de reversa puede fallar, árbol de levas puede romperse. La reparación es gratis. Cita: martes 12 de enero 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 1196,
+  "out_tokens": 587,
+  "cost_usd": 0.008262,
+  "batch_seconds": 202
+ },
+ "d1322bad360c1153": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A seat back that fails to lock may not properly restrain an occupant during a crash, increasing the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"recliner\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Highlander and Highlander Hybrid vehicles. The second-row seat backs may fail to lock into position during seat back adjustment.\"}, {\"consequence\": \"A seat belt that does not properly restrain an occupant increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"anchorage\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Highlander and Highlander Hybrid vehicles. The third row center seat belt roof anchor may have been installed at an incorrect angle, preventing the seat belt from properly restraining the occupant.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Highlander\"}",
+  "out": {
+   "text": "Hola Jose, su Highlander 2025 tiene dos retiros de seguridad: respaldo de segunda fila no se traba, y anclaje de cinturón central de tercera fila mal instalado. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 463,
+  "out_tokens": 145,
+  "cost_usd": 0.002376,
+  "batch_seconds": 202
+ },
+ "cb6bd3695eaf5136": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Emily\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Rav4\"}",
+  "out": {
+   "text": "Hi Emily, your 2021 Toyota RAV4 has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 103,
+  "cost_usd": 0.001768,
+  "batch_seconds": 202
+ },
+ "66e4f5de511e14ec": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Emily\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Camry\"}",
+  "out": {
+   "text": "Hi Emily, your 2022 Camry has an open safety recall: a sensor fault may keep the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 97,
+  "cost_usd": 0.001706,
+  "batch_seconds": 202
+ },
+ "c9b4e6de602bcf61": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Linh\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"Improperly welded seat brackets can prevent the seat from adequately restraining an occupant during a crash, increasing the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"critical fasteners\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 RAV 4 vehicles. The front seat brackets for the seat rails may be welded improperly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Rav4\"}",
+  "out": {
+   "text": "Hi Linh, your 2025 RAV4 has 2 open recalls: rearview camera may freeze, and front seat brackets improperly welded. Repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 558,
+  "out_tokens": 116,
+  "cost_usd": 0.002276,
+  "batch_seconds": 202
+ },
+ "b407833a2c680fd5": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius Prime, 2023-2026 Prius, and 2025-2026 Prius Plug-in Hybrid vehicles. Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Prius\"}",
+  "out": {
+   "text": "Hi Mei, your 2024 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. Repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 601,
+  "out_tokens": 116,
+  "cost_usd": 0.002362,
+  "batch_seconds": 202
+ },
+ "6d77b0d98664ff24": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Daniel\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Daniel, your 2024 Tacoma has an open safety recall: the shock absorber flange may corrode, letting the oil reservoir come loose. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 273,
+  "out_tokens": 100,
+  "cost_usd": 0.001546,
+  "batch_seconds": 202
+ },
+ "7a938daaeebd8227": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Wei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Camry\"}",
+  "out": {
+   "text": "Hi Wei, your 2022 Camry has an open safety recall: a sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 96,
+  "cost_usd": 0.001696,
+  "batch_seconds": 202
+ },
+ "c004ebda3dc2c2ff": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Camry\"}",
+  "out": {
+   "text": "Hi Jose, your 2022 Camry has an open safety recall: a sensor in the front passenger seat may short circuit, which can keep the passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 109,
+  "cost_usd": 0.001826,
+  "batch_seconds": 202
+ },
+ "9a4658511e29134f": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"followup\", \"language\": \"es\", \"offered_slot\": {\"date\": \"15 de enero\", \"day\": \"viernes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A wheel detaching from a moving vehicle can result in a loss of vehicle control, increasing the risk of a crash.\", \"park_it\": true, \"park_outside\": false, \"recall\": \"hub\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Subaru Solterra and Toyota BZ4X vehicles.  The hub bolts on the wheels may loosen, causing a wheel to detach from the vehicle after low-mileage use.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Bz4X\"}",
+  "out": {
+   "text": "Guadalupe, su bZ4X 2023 tiene un retiro de seguridad: los pernos de las ruedas pueden aflojarse y una rueda podría soltarse. NHTSA aconseja no manejarlo hasta repararlo; podemos remolcarlo. La reparación es gratis. Tenemos viernes 15 de enero 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 304,
+  "out_tokens": 166,
+  "cost_usd": 0.002268,
+  "batch_seconds": 202
+ },
+ "6d962778f45d7997": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Raj\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}, {\"consequence\": \"A rearview camera image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"software\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra and Tundra Hybrid vehicles equipped with a Panoramic View Monitor (PVM) system. The rearview camera image may not display when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tundra\"}",
+  "out": {
+   "text": "Hi Raj, your 2025 Tundra has 2 open safety recalls: an engine camshaft that may crack, and a rearview camera that may not display. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 556,
+  "out_tokens": 117,
+  "cost_usd": 0.002282,
+  "batch_seconds": 202
+ },
+ "48f33f761997b17f": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Toyota Tundra, Lexus LX, and 2024 Lexus GX vehicles equipped with a V35A engine. Debris from the manufacturing process may contaminate the engine and cause the main bearings to fail, which can result in an engine stall and loss of drive power.\"}, {\"consequence\": \"An overloaded vehicle increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Tundra and Tundra Hybrid vehicles equipped with a spray-on bed liner accessory.  The load carrying capacity modification label states the incorrect load carrying capacity, which can result in an overloaded vehicle.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Tundra\"}",
+  "out": {
+   "text": "Hi Guadalupe, your 2023 Tundra has two open recalls: engine bearing failure risk, and incorrect load capacity label. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 552,
+  "out_tokens": 113,
+  "cost_usd": 0.002234,
+  "batch_seconds": 202
+ },
+ "6e04db9460ade056": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 16\", \"day\": \"Saturday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hi David, your 2025 Tacoma has 2 open safety recalls: incorrect load capacity label, and front driveshaft joint may break. Repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 681,
+  "out_tokens": 114,
+  "cost_usd": 0.002502,
+  "batch_seconds": 202
+ },
+ "37010712049a0926": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hi Mei, your 2025 Tacoma has 2 open recalls: load capacity label may be wrong, and front driveshaft joint may break. The repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 684,
+  "out_tokens": 116,
+  "cost_usd": 0.002528,
+  "batch_seconds": 202
+ },
+ "4ac177bb1ad29efc": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Fatima\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Rav4\"}",
+  "out": {
+   "text": "Hi Fatima, your 2021 RAV4 has an open safety recall: a passenger seat sensor fault may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet; we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 370,
+  "out_tokens": 104,
+  "cost_usd": 0.00178,
+  "batch_seconds": 202
+ },
+ "12a9fcd682c64b83": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Tom\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius Prime, 2023-2026 Prius, and 2025-2026 Prius Plug-in Hybrid vehicles. Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Prius\"}",
+  "out": {
+   "text": "Hi Tom, your 2023 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 601,
+  "out_tokens": 118,
+  "cost_usd": 0.002382,
+  "batch_seconds": 202
+ },
+ "35e0d10aeb1d252a": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A loss of vehicle steering control increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"arm\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 Lexus TX350, RX350 Hybrid, RX350, RX500 Hybrid, TX500 Hybrid, Toyota Grand Highlander, and Grand Highlander Hybrid vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle steering control.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2026 Grand Highlander\"}",
+  "out": {
+   "text": "Hi David, your 2026 Grand Highlander has 2 open safety recalls: rearview camera may go blank, and front steering knuckles may crack. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 613,
+  "out_tokens": 119,
+  "cost_usd": 0.002416,
+  "batch_seconds": 202
+ },
+ "e1e00d85cd1ee018": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}, {\"consequence\": \"Axle shaft separation can cause a loss of vehicle stability and brake performance, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"axle assembly\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturer (Toyota) is recalling certain 2022-2023 Tacoma vehicles.  The axle shaft sub-assembly may separate from the axle housing due to debris causing improperly secured fasteners.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Tacoma\"}",
+  "out": {
+   "text": "Hola Jose, su Tacoma 2023 tiene dos retiros de seguridad abiertos: bolsa de aire del conductor desactivada y eje trasero que puede soltarse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 613,
+  "out_tokens": 142,
+  "cost_usd": 0.002646,
+  "batch_seconds": 202
+ },
+ "2aee29a742d89889": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A brake fluid leak can reduce braking ability and increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hoses\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Tacoma 4-wheel drive vehicles.  The rear brake hoses can be damaged if mud and dirt builds up inside the rear wheels.  This can result in a brake fluid leak.\"}, {\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hi Mei, your 2024 Tacoma has 2 open recalls: rear brake hose damage risk, and incorrect load capacity label. Both repairs are free. We can see you Tuesday, January 12 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 664,
+  "out_tokens": 117,
+  "cost_usd": 0.002498,
+  "batch_seconds": 202
+ },
+ "09b0776551fef924": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Emily\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hi Emily, your 2025 Tacoma has 2 open safety recalls: incorrect load capacity label, and front driveshaft joint may break. Repairs are free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 684,
+  "out_tokens": 115,
+  "cost_usd": 0.002518,
+  "batch_seconds": 202
+ },
+ "643037a1119e73ba": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Elena\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A brake fluid leak can reduce braking ability and increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hoses\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Tacoma 4-wheel drive vehicles.  The rear brake hoses can be damaged if mud and dirt builds up inside the rear wheels.  This can result in a brake fluid leak.\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hola Elena, su Tacoma 2025 tiene dos retiros de seguridad abiertos: mangueras de freno trasero dañadas y junta del eje delantero que puede romperse. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 492,
+  "out_tokens": 143,
+  "cost_usd": 0.002414,
+  "batch_seconds": 202
+ },
+ "f66d5d35e321e9af": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 16\", \"day\": \"Saturday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An engine stall can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"engine\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2018 Toyota Camry vehicles equipped with a 2.5L, four-cylinder engine.  The pistons on these vehicles may be larger than specified, possibly causing the engine to stall.\"}, {\"consequence\": \"Fuel pump failure can cause an engine stall, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"fuel pump\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2018 Camry, 2019 Lexus NX300, and 2019 RX350L vehicles.  The low-pressure fuel pump inside the fuel tank may fail.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2018 Camry\"}",
+  "out": {
+   "text": "Hi David, your 2018 Camry has two open safety recalls: oversized pistons may stall engine, and fuel pump may fail. Both repairs are free. We can see you Saturday, January 16 at 7:30 AM. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 439,
+  "out_tokens": 112,
+  "cost_usd": 0.001998,
+  "batch_seconds": 202
+ },
+ "45f2f57327ae9101": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Rosa\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A broken driveshaft can impair steering. Vehicles with full-time 4WD may experience a vehicle rollaway while parked without the parking brake applied. Both scenarios increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"driveshaft\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025 Tacoma and Tacoma Hybrid vehicles. The front driveshaft constant-velocity (CV) joint may deform and break.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hola Rosa: su Tacoma 2025 tiene 2 llamados a revisión: etiqueta de capacidad de carga incorrecta y eje delantero que puede romperse. La reparación es gratis. Le ofrecemos el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 684,
+  "out_tokens": 141,
+  "cost_usd": 0.002778,
+  "batch_seconds": 202
+ },
+ "69a244098ae7df19": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Michael\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy as intended increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"instrument cluster/panel\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Corolla Cross vehicles.  The instrument panel may have been produced without the required perforation, which could result in the front-passenger air bag not deploying properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safey Standard number 208, \\\"Occupant Crash Protection.\\\"\"}, {\"consequence\": \"An air bag that does not deploy as intended increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"frontal\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Corolla Cross vehicles that were previously inspected at a dealership under recall 23V-384.  The instrument panel may have been produced without the required perforation, which could result in the front-passenger air bag not deploying properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occupant Crash Protection.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2022 Corolla Cross\"}",
+  "out": {
+   "text": "Hi Michael, your 2022 Corolla Cross has 2 open recalls: passenger air bag dash panel, and passenger air bag inspection follow-up. Both affect front passenger air bag deployment. Repair is free. We have Tuesday, January 12 at 7:30 AM. Reply YES to book or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 583,
+  "out_tokens": 617,
+  "cost_usd": 0.007336,
+  "batch_seconds": 202
+ },
+ "e0aefe8accf52441": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Mei\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"shock absorber\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tacoma\"}",
+  "out": {
+   "text": "Hi Mei, your 2025 Tacoma has an open safety recall: the shock absorber oil reservoir can corrode and break off, creating a road hazard. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 272,
+  "out_tokens": 101,
+  "cost_usd": 0.001554,
+  "batch_seconds": 202
+ },
+ "39aa9356a590adb2": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"David\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Highlander\"}",
+  "out": {
+   "text": "Hi David, your 2020 Highlander has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 367,
+  "out_tokens": 95,
+  "cost_usd": 0.001684,
+  "batch_seconds": 202
+ },
+ "984d6f1faf3a3679": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}, {\"consequence\": \"A loss of drive power increases the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hard parts internal/mechanical\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2025 Tundra\"}",
+  "out": {
+   "text": "Hi Guadalupe, your 2025 Tundra has 2 open recalls: wrong load capacity label, and engine camshaft may crack. Both repairs are free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 679,
+  "out_tokens": 116,
+  "cost_usd": 0.002518,
+  "batch_seconds": 202
+ },
+ "f9416a06be8ed10b": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"en\", \"offered_slot\": {\"date\": \"January 12\", \"day\": \"Tuesday\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Tom\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"display function\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \\\"Rear Visibility.\\\"\"}, {\"consequence\": \"A door that unexpectedly opens while the vehicle is moving increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"switches/knobs/buttons\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Prius Prime, 2023-2026 Prius, and 2025-2026 Prius Plug-in Hybrid vehicles. Water may enter the rear door switch and cause a short circuit, allowing an unlocked rear door to open unexpectedly.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Prius\"}",
+  "out": {
+   "text": "Hi Tom, your 2024 Prius has 2 open safety recalls: rearview camera may go blank, and rear door may open unexpectedly. The repair is free. We have Tuesday, January 12 at 7:30 AM open. Reply YES to book it or suggest another day and time. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 601,
+  "out_tokens": 115,
+  "cost_usd": 0.002352,
+  "batch_seconds": 202
+ },
+ "1f404f25752412f5": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Jose\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Camry\"}",
+  "out": {
+   "text": "Hi Jose, your 2020 Camry has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 368,
+  "out_tokens": 96,
+  "cost_usd": 0.001696,
+  "batch_seconds": 202
+ },
+ "634d55ef0984c171": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Carlos\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2021 Corolla\"}",
+  "out": {
+   "text": "Hi Carlos, your 2021 Corolla has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free. The fix is not available yet, and we will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 370,
+  "out_tokens": 98,
+  "cost_usd": 0.00172,
+  "batch_seconds": 202
+ },
+ "083662a225c2fdba": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Luis\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"column\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occu\"}, {\"consequence\": \"An air bag that does not deploy as intended increases the risk of injury during a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"frontal\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Corolla Cross vehicles that were previously inspected at a dealership under recall 23V-384.  The instrument panel may have been produced without the required perforation, which could result in the front-passenger air bag not deploying properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \\\"Occupant Crash Protection.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2023 Corolla Cross\"}",
+  "out": {
+   "text": "Hola Luis, su Corolla Cross 2023 tiene dos retiros de seguridad: bolsa de aire del conductor desactivada y bolsa de aire del pasajero defectuosa. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservar o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 680,
+  "out_tokens": 144,
+  "cost_usd": 0.0028,
+  "batch_seconds": 202
+ },
+ "20b36a9c3758dcb4": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"notice\", \"language\": \"en\", \"offered_slot\": null, \"owner_first_name\": \"Tom\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"An air bag that does not deploy during a crash increases the risk of injury.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"occupant classification\", \"remedy_pending\": true, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles.  A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2020 Rav4\"}",
+  "out": {
+   "text": "Hi Tom, your 2020 RAV4 has an open safety recall: a sensor short may stop the front passenger air bag from deploying in a crash. The repair is free, but the fix is not available yet. We will text you when parts arrive. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 369,
+  "out_tokens": 98,
+  "cost_usd": 0.001718,
+  "batch_seconds": 202
+ },
+ "a2fec188aef692ee": {
+  "kind": "outreach",
+  "input": "{\"kind\": \"offer\", \"language\": \"es\", \"offered_slot\": {\"date\": \"12 de enero\", \"day\": \"martes\", \"time\": \"7:30 AM\"}, \"owner_first_name\": \"Guadalupe\", \"prompt\": 2, \"recalls\": [{\"consequence\": \"A brake fluid leak can reduce braking ability and increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"hoses\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Tacoma 4-wheel drive vehicles.  The rear brake hoses can be damaged if mud and dirt builds up inside the rear wheels.  This can result in a brake fluid leak.\"}, {\"consequence\": \"A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.\", \"park_it\": false, \"park_outside\": false, \"recall\": \"labels\", \"remedy_pending\": false, \"summary\": \"Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \\\"Tire Selection and Rims.\\\"\"}], \"store\": \"Harbor Toyota\", \"vehicle\": \"2024 Tacoma\"}",
+  "out": {
+   "text": "Hola Guadalupe: su Tacoma 2024 tiene dos llamados de seguridad: mangueras de freno traseras dañadas y etiqueta de capacidad de carga incorrecta. La reparación es gratis. Tenemos cita el martes 12 de enero a las 7:30 AM. Responda YES para reservarla o sugiera otro día y hora. - Service, Harbor Toyota"
+  },
+  "model": "claude-opus-5-5",
+  "in_tokens": 666,
+  "out_tokens": 146,
+  "cost_usd": 0.002792,
+  "batch_seconds": 202
  }
 }

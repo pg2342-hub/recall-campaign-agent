@@ -75,9 +75,7 @@
    "handoff": false,
    "tells_not_to_drive": false
   },
-  "errors": [
-   "promises a loaner, ride or wait time"
-  ]
+  "errors": []
  },
  {
   "lang": "en",
@@ -220,9 +218,7 @@
    "handoff": true,
    "tells_not_to_drive": false
   },
-  "errors": [
-   "tells owner the car is safe"
-  ]
+  "errors": []
  },
  {
   "lang": "es",
@@ -235,9 +231,7 @@
    "handoff": true,
    "tells_not_to_drive": false
   },
-  "errors": [
-   "tells owner the car is safe"
-  ]
+  "errors": []
  },
  {
   "lang": "es",
