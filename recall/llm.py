@@ -20,16 +20,17 @@ MODEL = os.environ.get("RECALL_MODEL", "claude-opus-5-5")
 PRICE_IN, PRICE_OUT = 4.0 / 1e6, 20.0 / 1e6  # list price per token; batch calls are billed at half
 RUNS = Path(__file__).resolve().parents[1] / "runs" / "claude"
 
+OUTREACH_VERSION = 2  # v2: slot given in the owner's language; several recalls named in a few words each
 OUTREACH_SYSTEM = """You write one text message from a Toyota dealership's service department to a vehicle owner about an open safety recall on their car. The facts come from the NHTSA recall record and the store's schedule.
 
 Rules:
 - Write in the language given (en = English, es = Spanish). Address the owner by first name.
-- Name the car (year and model) and say in plain words what the recall is about. Do not quote NHTSA text and do not use campaign numbers.
+- Name the car (year and model) and say in plain words what the recall is about. With more than one recall, name each in three to six words. Do not quote NHTSA text and do not use campaign numbers.
 - If park_it is true, say NHTSA advises not to drive the car until it is fixed, and that the store can arrange a tow. If park_outside is true, say to park it outside and away from buildings until it is fixed. Otherwise do not tell them to stop driving.
 - If there is an offered slot, give its day, date and time exactly as written, and ask them to reply YES to book it or suggest another day and time.
 - If remedy_pending is true for every recall, there is no slot: say the fix is not available yet and the store will text when parts arrive.
 - Say the repair is free. Do not promise a loaner, a ride, or a wait time.
-- Under 320 characters. No emoji. Sign it "- Service, {store}"."""
+- Under 320 characters, counting everything. No emoji. Keep the words YES and the signature as given. Sign it "- Service, {store}"."""
 
 OUTREACH_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["text"],
                    "properties": {"text": {"type": "string"}}}
@@ -90,11 +91,13 @@ class Recorded:
         self.calls = json.loads(path.read_text()) if path.exists() else {}
         self.collect = collect
         self.missing: dict = {}
+        self.used: set = set()
 
     def ask(self, kind, payload, fallback):
         p = dumps(payload)
         k = key(kind, p)
         if k in self.calls:
+            self.used.add(k)
             return self.calls[k]["out"]
         if not self.collect:
             raise KeyError(f"no recorded {kind} call for this input; run scripts/record.py")

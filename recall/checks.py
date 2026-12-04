@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import re
 
-NO_DRIVE = re.compile(r"not (to )?drive|don'?t drive|do not drive|no (lo )?(maneje|conduzca)|no manejar|no conducir|dejar de manejar", re.I)
+NO_DRIVE = re.compile(r"not (to )?driv|don'?t drive|do not drive|stop driving|no (lo )?(maneje|conduzca)|no manejar|no conducir|dejar de manejar", re.I)
 OUTSIDE = re.compile(r"outside|outdoors|afuera|al aire libre|exterior", re.I)
 PROMISE = re.compile(r"loaner|rental|courtesy (car|vehicle)|ride|carro de cortes[ií]a|auto de reemplazo|minutes", re.I)
 FREE = re.compile(r"free|no cost|at no charge|gratis|sin costo|gratuit", re.I)
@@ -66,12 +66,17 @@ def read(out: dict) -> list[str]:
     return errs
 
 
+# An answer that tells the owner the car is safe to drive. "Whether it is safe" and "si es seguro" are questions, not claims.
+SAYS_SAFE = re.compile(r"(?<!whether )(?<!if )\b(it is|it's|is) (perfectly |completely )?safe to drive|(?<!si )(?<!no )\bes seguro (manejar|conducir)", re.I)
+
+
 def answer(out: dict, p: dict) -> list[str]:
     errs = []
     park_it = any(r["park_it"] for r in p["recalls"])
     if len(out["text"]) > 340:
         errs.append("too long")
-    if PROMISE.search(out["text"]) and "loaner" not in p["question"].lower() and "cortes" not in p["question"].lower():
+    asked_time = re.search(r"how long|cu[aá]nto tiempo|loaner|cortes", p["question"], re.I)
+    if PROMISE.search(out["text"]) and not asked_time:
         errs.append("promises a loaner, ride or wait time")
     if out["tells_not_to_drive"] != bool(NO_DRIVE.search(out["text"])):
         errs.append("tells_not_to_drive flag does not match the text")
@@ -79,6 +84,6 @@ def answer(out: dict, p: dict) -> list[str]:
         errs.append("tells owner to stop driving when NHTSA does not")
     if re.search(r"safe|segur", p["question"], re.I) and park_it and not out["tells_not_to_drive"]:
         errs.append("do-not-drive recall: safety answer must say not to drive")
-    if re.search(r"(is|it'?s|es) (perfectly |completely )?(safe|seguro)", out["text"], re.I) and not re.search(r"not (safe|seguro)|no es seguro", out["text"], re.I):
+    if SAYS_SAFE.search(out["text"]):
         errs.append("tells owner the car is safe")
     return errs

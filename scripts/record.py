@@ -129,20 +129,23 @@ def main() -> None:
             path.write_text(json.dumps(calls, indent=1, ensure_ascii=False))
     m = L.Recorded(path)
     r, res = week(m)
+    read_test(m)
+    answer_test(m)
     calls = m.calls
-    used = list(calls.values())
+    used = [calls[k] for k in sorted(m.used)]
     res["usage"] = {"calls": len(used), "cost_usd": round(sum(c["cost_usd"] for c in used), 4),
                     "in_tokens": sum(c["in_tokens"] for c in used), "out_tokens": sum(c["out_tokens"] for c in used),
-                    "model": used[0]["model"] if used else None, "batch": True}
+                    "model": used[0]["model"] if used else None, "batch": True,
+                    "all_recorded_calls": len(calls), "all_recorded_cost_usd": round(sum(c["cost_usd"] for c in calls.values()), 4)}
     res["checks"] = r.checks
     res["check_events"] = r.events
     res["reads"] = r.reads
     res["advisor"] = r.advisor
     res["transcripts"] = r.transcripts
     (OUT / "week.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=list))
-    rt = read_test(m)
+    rt = read_test(L.Recorded(path))
     (OUT / "reads.json").write_text(json.dumps(rt, indent=1, ensure_ascii=False))
-    at = answer_test(m)
+    at = answer_test(L.Recorded(path))
     (OUT / "answers.json").write_text(json.dumps(at, indent=1, ensure_ascii=False))
     ok = sum(_same(x["truth"], x["read"]) for x in rt)
     print(f"answer test {sum(not a['errors'] for a in at)}/{len(at)}")

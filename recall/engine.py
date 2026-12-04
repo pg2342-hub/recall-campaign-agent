@@ -21,6 +21,8 @@ FOLLOWUP = 3  # days before an unanswered offer gets one follow-up
 WINDOW = 7  # how far ahead the agent offers slots, except for tier 1 cars
 REPLY_RATE = 0.55  # share of offers the agent expects to turn into bookings, used to pace outreach
 STORE_NAME = "Harbor Toyota"
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 
 def first_name(owner: str) -> str:
@@ -129,15 +131,14 @@ class Run:
 
     # ----- the agent's texts
     def send_offer(self, car, d, slot_day, slot, cs, kind="offer"):
-        date = self.s.day(slot_day)
-        slot_txt = {"day": date.strftime("%A"), "date": date.strftime("%B %-d"), "time": SLOTS[slot]}
+        slot_txt = self.slot_words(slot_day, slot, car.lang)
         fallback_txt = (f"Hi {first_name(car.owner)}, your {car.year} {car.model.title()} has an open safety recall "
                         f"({', '.join(self.camp(n).short for n in cs)}). The repair is free. We have "
                         f"{slot_txt['day']}, {slot_txt['date']} at {slot_txt['time']} for you for 3 days. "
                         f"Reply YES or suggest another day and time. - Service, {STORE_NAME}")
         if any(self.camp(n).park_it for n in cs):
             fallback_txt = fallback_txt.replace("The repair is free.", "NHTSA advises not to drive it until it is fixed; we can arrange a tow. The repair is free.")
-        payload = {"store": STORE_NAME, "kind": kind, "owner_first_name": first_name(car.owner), "language": car.lang,
+        payload = {"prompt": L.OUTREACH_VERSION, "store": STORE_NAME, "kind": kind, "owner_first_name": first_name(car.owner), "language": car.lang,
                    "vehicle": f"{car.year} {car.model.title()}", "recalls": self.facts(car, cs), "offered_slot": slot_txt}
         out = self.llm.ask("outreach", payload, {"text": fallback_txt})
         text = out["text"]
@@ -155,7 +156,7 @@ class Run:
         fallback = (f"Hi {first_name(car.owner)}, your {car.year} {car.model.title()} has an open safety recall "
                     f"({', '.join(self.camp(n).short for n in cs)}). The fix is not available yet; we will text you "
                     f"as soon as parts arrive. The repair will be free. - Service, {STORE_NAME}")
-        payload = {"store": STORE_NAME, "kind": "notice", "owner_first_name": first_name(car.owner), "language": car.lang,
+        payload = {"prompt": L.OUTREACH_VERSION, "store": STORE_NAME, "kind": "notice", "owner_first_name": first_name(car.owner), "language": car.lang,
                    "vehicle": f"{car.year} {car.model.title()}", "recalls": self.facts(car, cs), "offered_slot": None}
         out = self.llm.ask("outreach", payload, {"text": fallback})
         text = out["text"]
@@ -190,7 +191,7 @@ class Run:
         notes = {"cost": "Recall repairs are free to the owner.", "duration": f"Shop estimate: about {self.hours(cs)} hours of work.",
                  "loaner": "Loaners are not guaranteed; an advisor confirms them by phone."}
         payload = {"store": STORE_NAME, "language": car.lang, "question": question, "vehicle": f"{car.year} {car.model.title()}",
-                   "recalls": self.facts(car, cs), "store_notes": notes, "offered_slot": slot_txt}
+                   "recalls": self.facts(car, cs), "store_notes": notes, "offered_slot": self.slot_words(self.st[car.id]["slot_day"], self.st[car.id]["slot"], car.lang)}
         out = self.llm.ask("answer", payload, topic_fallback)
         if self.llm.live:
             self.checks["answer"][0] += 1
@@ -259,6 +260,12 @@ class Run:
             ow = self.owners[car.id]
             if ow.answers_followup if s["followed"] else ow.answers_first:
                 self.inbox[d + 1 + ow.delay].append((car.id, ow.first, 1))
+
+    def slot_words(self, day, slot, lang):
+        date = self.s.day(day)
+        if lang == "es":
+            return {"day": DIAS[date.weekday()], "date": f"{date.day} de {MESES[date.month - 1]}", "time": SLOTS[slot]}
+        return {"day": date.strftime("%A"), "date": date.strftime("%B %-d"), "time": SLOTS[slot]}
 
     def slot_txt(self, s):
         date = self.s.day(s["slot_day"])
